@@ -1,0 +1,862 @@
+{
+    "app": {
+        "name": "WGPro",
+        "tips": "Notice",
+        "menu": "Menu",
+        "menubtn": "Open Menu"
+    },
+    "tips": {
+        "toNull": "Coming soon",
+        "backLaunch": "Press the crown button to return to the watch face",
+        "fail": "Error",
+        "run_success": "Success",
+        "run_fail": "Operation failed",
+        "run_fail_witherror": "Operation failed\n"
+    },
+    "menu": {
+        "chatroomlist": {
+            "msginfotext": "Message Details",
+            "msginfodemo": "[Nickname]\n${usrname}\n\n[User UID]\n${usruid}\n\n[IP Region]\n${usrip}\n\n[Sent At]\n${date}\n\n[Message]\n${data}",
+            "def": {
+                "item1": {
+                    "name": "Refresh",
+                    "id": "update"
+                },
+                "item2": {
+                    "name": "Add Room",
+                    "id": "addroom",
+                    "err1": "Input cannot be empty and must be numeric",
+                    "err2": "Maximum number of rooms reached",
+                    "err3": "Failed to add\nNo network or room not found"
+                },
+                "item3": {
+                    "name": "Create Room",
+                    "id": "createroom",
+                    "err1": "Room name and numeric Room ID are required",
+                    "err2": "Failed to create\n",
+                    "err3": "Failed to create\n"
+                },
+                "item4": {
+                    "name": "Settings",
+                    "id": "gosettings"
+                },
+                "item5": {
+                    "name": "Exit",
+                    "id": "exit"
+                },
+                "item6": {
+                    "name": "Back",
+                    "id": "back"
+                }
+            },
+            "item": {
+                "item1": {
+                    "name": "Room Info",
+                    "id": "roominfo",
+                    "demo": "[Room Name]\n${roomname}\n\n[Room ID]\n${roomid}"
+                },
+                "item2": {
+                    "name": "Delete Room",
+                    "id": "delroom"
+                },
+                "item3": {
+                    "name": "Clear History",
+                    "id": "clearchatdb"
+                },
+                "item4": {
+                    "name": "Back",
+                    "id": "back"
+                }
+            }
+        },
+        "pluginlist": {
+            "def": {
+                "item1": {
+                    "name": "Refresh",
+                    "id": "update"
+                },
+                "item2": {
+                    "name": "Add Plugin",
+                    "id": "addplug",
+                    "err1": "Input cannot be empty and must be numeric",
+                    "err2": "Maximum number of plugins reached",
+                    "err3": "Failed to add\nNo network or plugin not found"
+                },
+                "item3": {
+                    "name": "Exit",
+                    "id": "exit"
+                },
+                "item4": {
+                    "name": "Back",
+                    "id": "back"
+                }
+            },
+            "item": {
+                "item1": {
+                    "name": "Delete Plugin",
+                    "id": "delplug"
+                },
+                "item2": {
+                    "name": "Back",
+                    "id": "back"
+                }
+            }
+        },
+        "pathshowlist": {
+            "backpath": "Parent Folder",
+            "pathtext": "Folder",
+            "copytext": "Copied. Long-press to paste",
+            "copydeltext": "Cut. Long-press to paste",
+            "cpdcanceltext": "Canceled",
+            "fileinfodemotext": "[Name]\n${name}\n\n[Path]\n${path}\n\n[Size]\n${size}\n\n[Modified]\n${ltime}",
+            "pathinfodemotext": "[Name]\n${name}\n\n[Path]\n${path}\n\n[Modified]\n${ltime}",
+            "def": {
+                "item1": {
+                    "name": "Refresh",
+                    "id": "update"
+                },
+                "item2": {
+                    "name": "New Folder",
+                    "id": "addpath"
+                },
+                "item3": {
+                    "name": "New File",
+                    "id": "addfile"
+                },
+                "item4": {
+                    "name": "Back",
+                    "id": "back"
+                }
+            },
+            "itempath": {
+                "item1": {
+                    "name": "Refresh",
+                    "id": "update"
+                },
+                "item2": {
+                    "name": "New Folder",
+                    "id": "addpath"
+                },
+                "item3": {
+                    "name": "New File",
+                    "id": "addfile"
+                },
+                "item4": {
+                    "name": "Copy",
+                    "id": "copy"
+                },
+                "item5": {
+                    "name": "Cut",
+                    "id": "copydel"
+                },
+                "item6": {
+                    "name": "Delete",
+                    "id": "deletepath",
+                    "show": "Delete folder \"${name}\" and all its contents?"
+                },
+                "item7": {
+                    "name": "Rename",
+                    "id": "renamepath"
+                },
+                "item8": {
+                    "name": "Properties",
+                    "id": "pathinfo"
+                },
+                "item9": {
+                    "name": "Back",
+                    "id": "back"
+                }
+            },
+            "itemfile": {
+                "item1": {
+                    "name": "Refresh",
+                    "id": "update"
+                },
+                "item2": {
+                    "name": "New Folder",
+                    "id": "addpath"
+                },
+                "item3": {
+                    "name": "New File",
+                    "id": "addfile"
+                },
+                "item4": {
+                    "name": "Open With",
+                    "id": "openway"
+                },
+                "item5": {
+                    "name": "Copy",
+                    "id": "copy"
+                },
+                "item6": {
+                    "name": "Cut",
+                    "id": "copydel"
+                },
+                "item7": {
+                    "name": "Delete",
+                    "id": "deletefile",
+                    "show": "Delete file \"${name}\"?"
+                },
+                "item8": {
+                    "name": "Rename",
+                    "id": "renamefile"
+                },
+                "item9": {
+                    "name": "Properties",
+                    "id": "fileinfo"
+                },
+                "item10": {
+                    "name": "Back",
+                    "id": "back"
+                }
+            },
+            "fileopenway": {
+                "item1": {
+                    "name": "Text",
+                    "id": "fow_text"
+                },
+                "item2": {
+                    "name": "Image",
+                    "id": "fow_photo"
+                },
+                "item3": {
+                    "name": "Audio",
+                    "id": "fow_music"
+                },
+                "item4": {
+                    "name": "Video",
+                    "id": "fow_video"
+                },
+                "item5": {
+                    "name": "Archive",
+                    "id": "fow_zip"
+                },
+                "item6": {
+                    "name": "Other",
+                    "id": "fow_other"
+                },
+                "item7": {
+                    "name": "Back",
+                    "id": "back"
+                }
+            },
+            "fileopen": {
+                "fow_text": {
+                    "item1": {
+                        "name": "WGPro: Text Viewer",
+                        "id": "fo_text_wgdisplay"
+                    },
+                    "item2": {
+                        "name": "Back",
+                        "id": "back_fileopen"
+                    }
+                },
+                "fow_photo": {
+                    "item1": {
+                        "name": "WGPro: Image Viewer",
+                        "id": "fo_photo_wgdisplay"
+                    },
+                    "item2": {
+                        "name": "Back",
+                        "id": "back_fileopen"
+                    }
+                },
+                "fow_music": {
+                    "item1": {
+                        "name": "WGPro: Media Player",
+                        "id": "fo_music_wgmusicplayer"
+                    },
+                    "item2": {
+                        "name": "Back",
+                        "id": "back_fileopen"
+                    }
+                },
+                "fow_video": {
+                    "item1": {
+                        "name": "Back",
+                        "id": "back_fileopen"
+                    }
+                },
+                "fow_zip": {
+                    "item1": {
+                        "name": "Back",
+                        "id": "back_fileopen"
+                    }
+                },
+                "fow_other": {
+                    "item1": {
+                        "name": "Back",
+                        "id": "back_fileopen"
+                    }
+                }
+            },
+            "itemcpd": {
+                "item1": {
+                    "name": "Refresh",
+                    "id": "update"
+                },
+                "item2": {
+                    "name": "Paste Here",
+                    "id": "paste"
+                },
+                "item3": {
+                    "name": "Cancel Paste",
+                    "id": "pastecancel"
+                },
+                "item4": {
+                    "name": "Back",
+                    "id": "back"
+                }
+            }
+        }
+    },
+    "acts": {
+        "settings": {
+            "appinfo": {
+                "tabtext": "About App",
+                "p1": {
+                    "item1": {
+                        "text": "App Info",
+                        "subtext": "View developer and build details"
+                    },
+                    "item2": {
+                        "text": "Activation",
+                        "subtext": "Activate to unlock all features"
+                    },
+                    "item3": {
+                        "text": "App Update",
+                        "subtext": "Check for updates and patches"
+                    }
+                },
+                "p2": {
+                    "item1": {
+                        "text": "Backup App",
+                        "subtext": "Backup or restore app settings"
+                    },
+                    "item2": {
+                        "text": "Reset App",
+                        "subtext": "Clear all settings and data"
+                    }
+                },
+                "p3": {
+                    "item1": {
+                        "text": "Join QQ Group",
+                        "subtext": "Join the official WGPro QQ group"
+                    }
+                },
+                "run": {
+                    "clilogo": {
+                        "title": "Application",
+                        "text": "[App Name]\n${name}\n\n[Version]\n${versionName}\n\n[Build Code]\n${versionCode}"
+                    },
+                    "appabout": {
+                        "title": "App Info",
+                        "text": "[Original Author]\n\nTypheye\n\n[ES/EN Translation]\n\nChristian Cabrero (GPL-3.0)\n\n[Original Contact]\n\nQQ: 498978473\nEmail: typheye@typheye.com"
+                    },
+                    "appactive": {
+                        "title": "Activation",
+                        "text": "Activated"
+                    },
+                    "appupdate": {
+                        "title": "App Update",
+                        "text": "Already up to date"
+                    },
+                    "appbackup": {
+                        "title": "Backup App",
+                        "text": "Coming soon"
+                    },
+                    "appedit": {
+                        "title": "Device Profile",
+                        "text": "Coming soon"
+                    },
+                    "appreset": {
+                        "title": "Reset App",
+                        "text": "Coming soon"
+                    },
+                    "joinqqun": {
+                        "title": "Join QQ Group",
+                        "text": "Join the official WGPro QQ group",
+                        "uri": "https://qm.qq.com/q/l9bdfqRmRW"
+                    }
+                }
+            },
+            "appupdate": {
+                "tabtext": "App Update",
+                "toinfo": "Tap to view details",
+                "fail": "Load failed...",
+                "haveupdate": "New version available",
+                "noupdate": "Already up to date",
+                "p1": {
+                    "item1": {
+                        "text": "Check Updates",
+                        "subtext": "Check for updates now"
+                    },
+                    "item2": {
+                        "text": "Auto Check",
+                        "subtext": "Check for updates on startup"
+                    }
+                },
+                "p2": {
+                    "item1": {
+                        "text": "Update App",
+                        "subtext": "Loading...",
+                        "sub": {
+                            "item1": {
+                                "text": "Current Version",
+                                "subtext": "Loading..."
+                            },
+                            "item2": {
+                                "text": "Latest Version",
+                                "subtext": "Loading..."
+                            },
+                            "item3": {
+                                "text": "Release Date",
+                                "subtext": "Loading..."
+                            },
+                            "item4": {
+                                "text": "Changelog",
+                                "subtext": "Loading..."
+                            },
+                            "item5": {
+                                "text": "Update Now",
+                                "subtext": "Tap to scan update QR code"
+                            }
+                        }
+                    }
+                }
+            },
+            "taccount": {
+                "tabtext": "Typheye Account",
+                "defname": "Not logged in",
+                "errname": "Load error",
+                "nonename": "Not set",
+                "uidtext": "Account UID",
+                "usernametext": "Nickname",
+                "userinfotext": "Bio",
+                "loginerror": "Session expired. Please go to Settings to sign in again",
+                "delusertext": "To delete your Typheye account, scan the QR code below on your phone",
+                "p1": {
+                    "item1": {
+                        "text": "Bio",
+                        "subtext": "Sign in to edit your profile"
+                    },
+                    "item2": {
+                        "text": "Allow Auth",
+                        "subtext": "Allow authorizing other apps"
+                    }
+                },
+                "p2": {
+                    "item1": {
+                        "text": "Edit Nickname",
+                        "subtext": "Tap to change your nickname"
+                    },
+                    "item2": {
+                        "text": "Edit Bio",
+                        "subtext": "Tap to change your bio"
+                    }
+                },
+                "p3": {
+                    "item1": {
+                        "text": "Sign Out",
+                        "subtext": "Sign out of your Typheye account"
+                    },
+                    "item2": {
+                        "text": "Delete Account",
+                        "subtext": "Permanently delete your account",
+                        "uri": "https://service.typheye.cn/site/user/center/delete/"
+                    }
+                }
+            },
+            "tserver": {
+                "tabtext": "Cloud Services",
+                "p1": {
+                    "item1": {
+                        "text": "Announcements",
+                        "subtext": "View app announcements"
+                    },
+                    "item2": {
+                        "text": "Watch Chat",
+                        "subtext": "Simple anonymous chatrooms"
+                    }
+                }
+            },
+            "tacclogin": {
+                "tabtext": "Sign In",
+                "switchway": "QR Sign In",
+                "err1": "Account and password cannot be empty",
+                "err2": "Sign in failed\nCould not connect to server",
+                "err3": "Sign in failed\n"
+            },
+            "taccqrlogin": {
+                "tabtext": "Sign In",
+                "switchway": "Password",
+                "info1": "Waiting for approval",
+                "err1": "Account and password cannot be empty",
+                "err2": "Sign in failed\nCould not connect to server",
+                "err3": "Sign in failed\n",
+                "err4": "Sign in denied by user",
+                "err5": "Sign in timed out",
+                "err6": "Sign in canceled by user"
+            },
+            "tacceditnick": {
+                "tabtext": "Edit Nickname",
+                "err1": "Nickname cannot be empty",
+                "err2": "Update failed\nCould not connect to server",
+                "err3": "Update failed\n"
+            },
+            "tacceditshuo": {
+                "tabtext": "Edit Bio",
+                "err1": "Bio cannot be empty",
+                "err2": "Update failed\nCould not connect to server",
+                "err3": "Update failed\n"
+            },
+            "textdisplay": {
+                "tabtext": "Text Viewer",
+                "p1": {
+                    "item1": {
+                        "text": "Save Progress",
+                        "subtext": "Remember reading position"
+                    },
+                    "item2": {
+                        "text": "Disable Swipe",
+                        "subtext": "Disable swipe to turn pages"
+                    },
+                    "item3": {
+                        "text": "Vertical Paging",
+                        "subtext": "Scroll up/down to turn pages"
+                    }
+                },
+                "p2": {
+                    "item1": {
+                        "text": "Font Size"
+                    },
+                    "item2": {
+                        "text": "Text Color"
+                    },
+                    "item3": {
+                        "text": "Background"
+                    }
+                },
+                "p3": {
+                    "item1": {
+                        "text": "Enable T9",
+                        "subtext": "Use T9 keypad layout"
+                    },
+                    "item2": {
+                        "text": "Long Vibration",
+                        "subtext": "Long haptic feedback on keys"
+                    }
+                }
+            },
+            "filemanger": {
+                "tabtext": "File Manager",
+                "p1": {
+                    "item1": {
+                        "text": "Keep Clipboard",
+                        "subtext": "Preserve copy/cut buffer"
+                    }
+                }
+            },
+            "browser": {
+                "tabtext": "X1 Browser",
+                "p1": {
+                    "item1": {
+                        "text": "Hide Debug",
+                        "subtext": "Hide browser debug info"
+                    },
+                    "item2": {
+                        "text": "Homepage"
+                    }
+                }
+            },
+            "tdsize": {
+                "tabtext": "Font Size",
+                "settips": "Size:",
+                "demo": "Hello"
+            },
+            "tdcolor": {
+                "settips": "Color:",
+                "demo": "Hello"
+            }
+        },
+        "wgchat": {
+            "newRoom": "New Room",
+            "room": {
+                "unsupportedMsg": "This message type is not supported yet",
+                "unknown": "Unknown",
+                "admin": "Admin",
+                "typeshow": {
+                    "b11": "[Attachment] Image",
+                    "b9": "[Attachment] Audio",
+                    "b8": "[Attachment] Video",
+                    "b14": "[Attachment] File"
+                }
+            },
+            "pushmsg": {
+                "tabtext": "Send Message",
+                "tip1": "Sign in to your Typheye account to send messages",
+                "err1": "Message cannot be empty",
+                "err2": "Send failed\nCould not connect to server",
+                "err3": "Send failed\n"
+            },
+            "settings": {
+                "tabtext": "Watch Chat",
+                "p1": {
+                    "item1": {
+                        "text": "Edit Nickname",
+                        "subtext": "Go to Typheye Account to edit"
+                    }
+                }
+            }
+        },
+        "browser": {
+            "setdefuri": {
+                "tabtext": "Homepage"
+            }
+        },
+        "plugin": {
+            "recommended": "Featured Plugins",
+            "project": {
+                "p10001": {
+                    "tabtext": "File Transfer",
+                    "uploadtiptabtext": "Upload File",
+                    "uploadtiptext": "Scan the QR code below to continue",
+                    "uploadtipuri": "https://wgpro.typheye.cn/push/",
+                    "success": "Download complete\n\n[File Path]\n",
+                    "err1": "Transfer code cannot be empty and must be numeric",
+                    "err2": "Download failed\n",
+                    "err3": "Download failed\nNo network or invalid code"
+                }
+            }
+        },
+        "filemanger": {
+            "open": {
+                "imageshow": {
+                    "tabtext": "Image Viewer"
+                },
+                "textshow": {
+                    "tabtext": "Text Viewer",
+                    "err1": "Failed to open\n",
+                    "err2": "Files over 5 MB cannot be previewed yet"
+                }
+            }
+        },
+        "debug": {
+            "reqSuccess": "Request Succeeded",
+            "reqFail": "Request Failed",
+            "statusCode": "Status Code",
+            "errorCode": "Error Code",
+            "elapsed": "Elapsed",
+            "responseData": "Response Data",
+            "errorInfo": "Error Info",
+            "storageStatus": "Storage Status",
+            "filePath": "File Path",
+            "initStorage": "Init Storage",
+            "clearStorage": "Clear Storage",
+            "setValue": "Set Value",
+            "getValue": "Get Value",
+            "deleteKey": "Delete Key",
+            "opResult": "Result",
+            "currentContent": "Current Storage",
+            "opLog": "Logs",
+            "uninitialized": "Not initialized",
+            "initializing": "Initializing...",
+            "initialized": "Initialized",
+            "initFailed": "Init failed",
+            "enterKey": "Please enter a key",
+            "loadingContent": "Loading storage...",
+            "loadContentFail": "Failed to load storage"
+        }
+    },
+    "display": {
+        "home": {
+            "tabtext": "WGPro"
+        },
+        "systool": {
+            "tabtext": "System Tools",
+            "p1": {
+                "item1": {
+                    "text": "System Info",
+                    "subtext": "Device OS and hardware details"
+                },
+                "item2": {
+                    "text": "Storage",
+                    "subtext": "View available device storage"
+                },
+                "item3": {
+                    "text": "Display Test",
+                    "subtext": "Test screen colors and pixels"
+                }
+            },
+            "run": {
+                "sysinfo": {
+                    "title": "System Info",
+                    "text": "[Brand]\n${brand}\n\n[Manufacturer]\n${manufacturer}\n\n[Model]\n${model}\n\n[Codename]\n${product}\n\n[OS Type]\n${osType}\n\n[OS Version]\n${osVersionName}\n\n[OS Code]\n${osVersionCode}\n\n[Platform Version]\n${platformVersionName}\n\n[Platform Code]\n${platformVersionCode}\n\n[Language]\n${language}\n\n[Region]\n${region}\n\n[API Level]\n${APILevel}\n\n[Screen Width]\n${screenWidth}\n\n[Screen Height]\n${screenHeight}\n\n[Screen Density]\n${screenDensity}\n\n[Screen Shape]\n${screenShape}\n\n[Device Type]\n${deviceType}\n\n[Device ID]\n${deviceId}\n\n[Serial Number]\n${serial}"
+                },
+                "storagesize": {
+                    "title": "Storage",
+                    "availabletext": "Available | ${avasize} MB"
+                }
+            }
+        },
+        "filemanger": {
+            "tabtext": "File Manager",
+            "infotips": "Details",
+            "demoinfo": "[Title]\n${name}\n\n[Path]\n${uri}",
+            "p1": {
+                "item1": {
+                    "text": "Internal Storage",
+                    "subtext": "/",
+                    "uri": "internal://files/mnt"
+                },
+                "item2": {
+                    "text": "Documents",
+                    "subtext": "/Documents",
+                    "uri": "internal://files/mnt/Documents"
+                },
+                "item3": {
+                    "text": "Downloads",
+                    "subtext": "/Download",
+                    "uri": "internal://files/mnt/Download"
+                },
+                "item4": {
+                    "text": "Movies",
+                    "subtext": "/Movies",
+                    "uri": "internal://files/mnt/Movies"
+                },
+                "item5": {
+                    "text": "Music",
+                    "subtext": "/Music",
+                    "uri": "internal://files/mnt/Music"
+                },
+                "item6": {
+                    "text": "Pictures",
+                    "subtext": "/Pictures",
+                    "uri": "internal://files/mnt/Pictures"
+                }
+            }
+        },
+        "wgchat": {
+            "tabtext": "Watch Chat"
+        },
+        "browser": {
+            "tabtext": "X1 Browser"
+        },
+        "plugin": {
+            "tabtext": "Plugins",
+            "p1": {
+                "item1": {
+                    "text": "Text Translator",
+                    "id": "10000"
+                },
+                "item2": {
+                    "text": "Plugin 2",
+                    "id": "10000"
+                },
+                "item3": {
+                    "text": "Plugin 3",
+                    "id": "10000"
+                }
+            }
+        },
+        "more": {
+            "tabtext": "More",
+            "none": "No additional features available"
+        },
+        "settings": {
+            "tabtext": "Settings",
+            "p1": {
+                "item1": {
+                    "text": "Typheye Account",
+                    "subtext": "Manage your Typheye account"
+                },
+                "item2": {
+                    "text": "Cloud Services",
+                    "subtext": "Configure WGPro cloud services"
+                }
+            },
+            "p2": {
+                "item1": {
+                    "text": "Text Viewer",
+                    "subtext": "Reading and font preferences"
+                },
+                "item2": {
+                    "text": "File Manager",
+                    "subtext": "File management preferences"
+                },
+                "item3": {
+                    "text": "X1 Browser",
+                    "subtext": "Browser settings and homepage"
+                }
+            },
+            "p3": {
+                "item1": {
+                    "text": "About App",
+                    "subtext": "Version, updates and credits"
+                },
+                "item2": {
+                    "text": "Legal Info",
+                    "subtext": "Terms of service and privacy"
+                }
+            },
+            "run": {
+                "browser": {
+                    "title": "X1 Browser",
+                    "text": "Coming soon",
+                    "needlogin": "Sign in to your Typheye account to use this feature"
+                },
+                "polinfo": {
+                    "title": "Legal Info",
+                    "text": "Scan the QR code below to view WGPro legal policies",
+                    "uri": "https://wgpro.typheye.cn/policies/"
+                }
+            }
+        }
+    },
+    "public": {
+        "tip": "Notice",
+        "inittip": "Have you read and agreed to the",
+        "resettip": "Reset WGPro? This will erase all app data!",
+        "initpoli": "Terms of Service & Privacy Policy",
+        "comfirm": "Confirm",
+        "cancel": "Cancel",
+        "back": "Back",
+        "exit": "Exit",
+        "ref": "Refresh",
+        "wait": "Please wait...",
+        "appexit": "Are you sure you want to exit?",
+        "tacclogout": "Are you sure you want to sign out?"
+    },
+    "edittip": {
+        "p10001": {
+            "text1": "Enter 6-digit code"
+        },
+        "setdefuri": {
+            "text1": "Enter homepage URL"
+        },
+        "browser": {
+            "text1": "Enter URL to visit"
+        },
+        "addplug": {
+            "text1": "Enter Plugin ID"
+        },
+        "addroom": {
+            "text1": "Enter Room ID"
+        },
+        "createroom": {
+            "text1": "Enter Room Name & ID"
+        },
+        "tacceditnick": {
+            "text1": "Enter your nickname"
+        },
+        "tacceditshuo": {
+            "text1": "Enter your bio"
+        },
+        "tacclogin": {
+            "text1": "Enter account & password"
+        },
+        "taccqrlogin": {
+            "text1": "Scan the QR code"
+        }
+    }
+}

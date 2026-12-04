@@ -1,0 +1,862 @@
+{
+    "app": {
+        "name": "WGPro",
+        "tips": "Aviso",
+        "menu": "Menú",
+        "menubtn": "Abrir menú"
+    },
+    "tips": {
+        "toNull": "Próximamente",
+        "backLaunch": "Pulsa la corona para volver a la esfera",
+        "fail": "Error",
+        "run_success": "Operación exitosa",
+        "run_fail": "Error en la operación",
+        "run_fail_witherror": "Error en la operación\n"
+    },
+    "menu": {
+        "chatroomlist": {
+            "msginfotext": "Detalles del mensaje",
+            "msginfodemo": "[Apodo]\n${usrname}\n\n[UID]\n${usruid}\n\n[Región IP]\n${usrip}\n\n[Fecha]\n${date}\n\n[Mensaje]\n${data}",
+            "def": {
+                "item1": {
+                    "name": "Actualizar",
+                    "id": "update"
+                },
+                "item2": {
+                    "name": "Añadir sala",
+                    "id": "addroom",
+                    "err1": "El campo no puede estar vacío y debe ser numérico",
+                    "err2": "Se alcanzó el límite máximo de salas",
+                    "err3": "Error al añadir\nSin conexión o sala inexistente"
+                },
+                "item3": {
+                    "name": "Crear sala",
+                    "id": "createroom",
+                    "err1": "El nombre y el ID numérico son obligatorios",
+                    "err2": "Error al crear\n",
+                    "err3": "Error al crear\n"
+                },
+                "item4": {
+                    "name": "Ajustes",
+                    "id": "gosettings"
+                },
+                "item5": {
+                    "name": "Salir",
+                    "id": "exit"
+                },
+                "item6": {
+                    "name": "Volver",
+                    "id": "back"
+                }
+            },
+            "item": {
+                "item1": {
+                    "name": "Info de la sala",
+                    "id": "roominfo",
+                    "demo": "[Nombre]\n${roomname}\n\n[ID de sala]\n${roomid}"
+                },
+                "item2": {
+                    "name": "Eliminar sala",
+                    "id": "delroom"
+                },
+                "item3": {
+                    "name": "Borrar historial",
+                    "id": "clearchatdb"
+                },
+                "item4": {
+                    "name": "Volver",
+                    "id": "back"
+                }
+            }
+        },
+        "pluginlist": {
+            "def": {
+                "item1": {
+                    "name": "Actualizar",
+                    "id": "update"
+                },
+                "item2": {
+                    "name": "Añadir extensión",
+                    "id": "addplug",
+                    "err1": "El campo no puede estar vacío y debe ser numérico",
+                    "err2": "Se alcanzó el límite máximo de extensiones",
+                    "err3": "Error al añadir\nSin conexión o extensión inexistente"
+                },
+                "item3": {
+                    "name": "Salir",
+                    "id": "exit"
+                },
+                "item4": {
+                    "name": "Volver",
+                    "id": "back"
+                }
+            },
+            "item": {
+                "item1": {
+                    "name": "Eliminar extensión",
+                    "id": "delplug"
+                },
+                "item2": {
+                    "name": "Volver",
+                    "id": "back"
+                }
+            }
+        },
+        "pathshowlist": {
+            "backpath": "Carpeta superior",
+            "pathtext": "Carpeta",
+            "copytext": "Copiado. Mantén pulsado para pegar",
+            "copydeltext": "Cortado. Mantén pulsado para pegar",
+            "cpdcanceltext": "Cancelado",
+            "fileinfodemotext": "[Nombre]\n${name}\n\n[Ruta]\n${path}\n\n[Tamaño]\n${size}\n\n[Modificado]\n${ltime}",
+            "pathinfodemotext": "[Nombre]\n${name}\n\n[Ruta]\n${path}\n\n[Modificado]\n${ltime}",
+            "def": {
+                "item1": {
+                    "name": "Actualizar",
+                    "id": "update"
+                },
+                "item2": {
+                    "name": "Nueva carpeta",
+                    "id": "addpath"
+                },
+                "item3": {
+                    "name": "Nuevo archivo",
+                    "id": "addfile"
+                },
+                "item4": {
+                    "name": "Volver",
+                    "id": "back"
+                }
+            },
+            "itempath": {
+                "item1": {
+                    "name": "Actualizar",
+                    "id": "update"
+                },
+                "item2": {
+                    "name": "Nueva carpeta",
+                    "id": "addpath"
+                },
+                "item3": {
+                    "name": "Nuevo archivo",
+                    "id": "addfile"
+                },
+                "item4": {
+                    "name": "Copiar",
+                    "id": "copy"
+                },
+                "item5": {
+                    "name": "Cortar",
+                    "id": "copydel"
+                },
+                "item6": {
+                    "name": "Eliminar",
+                    "id": "deletepath",
+                    "show": "¿Eliminar la carpeta \"${name}\" y todo su contenido?"
+                },
+                "item7": {
+                    "name": "Renombrar",
+                    "id": "renamepath"
+                },
+                "item8": {
+                    "name": "Propiedades",
+                    "id": "pathinfo"
+                },
+                "item9": {
+                    "name": "Volver",
+                    "id": "back"
+                }
+            },
+            "itemfile": {
+                "item1": {
+                    "name": "Actualizar",
+                    "id": "update"
+                },
+                "item2": {
+                    "name": "Nueva carpeta",
+                    "id": "addpath"
+                },
+                "item3": {
+                    "name": "Nuevo archivo",
+                    "id": "addfile"
+                },
+                "item4": {
+                    "name": "Abrir con",
+                    "id": "openway"
+                },
+                "item5": {
+                    "name": "Copiar",
+                    "id": "copy"
+                },
+                "item6": {
+                    "name": "Cortar",
+                    "id": "copydel"
+                },
+                "item7": {
+                    "name": "Eliminar",
+                    "id": "deletefile",
+                    "show": "¿Eliminar el archivo \"${name}\"?"
+                },
+                "item8": {
+                    "name": "Renombrar",
+                    "id": "renamefile"
+                },
+                "item9": {
+                    "name": "Propiedades",
+                    "id": "fileinfo"
+                },
+                "item10": {
+                    "name": "Volver",
+                    "id": "back"
+                }
+            },
+            "fileopenway": {
+                "item1": {
+                    "name": "Texto",
+                    "id": "fow_text"
+                },
+                "item2": {
+                    "name": "Imagen",
+                    "id": "fow_photo"
+                },
+                "item3": {
+                    "name": "Audio",
+                    "id": "fow_music"
+                },
+                "item4": {
+                    "name": "Vídeo",
+                    "id": "fow_video"
+                },
+                "item5": {
+                    "name": "Comprimido",
+                    "id": "fow_zip"
+                },
+                "item6": {
+                    "name": "Otros",
+                    "id": "fow_other"
+                },
+                "item7": {
+                    "name": "Volver",
+                    "id": "back"
+                }
+            },
+            "fileopen": {
+                "fow_text": {
+                    "item1": {
+                        "name": "WGPro: Lector de texto",
+                        "id": "fo_text_wgdisplay"
+                    },
+                    "item2": {
+                        "name": "Volver",
+                        "id": "back_fileopen"
+                    }
+                },
+                "fow_photo": {
+                    "item1": {
+                        "name": "WGPro: Visor de imágenes",
+                        "id": "fo_photo_wgdisplay"
+                    },
+                    "item2": {
+                        "name": "Volver",
+                        "id": "back_fileopen"
+                    }
+                },
+                "fow_music": {
+                    "item1": {
+                        "name": "WGPro: Reproductor",
+                        "id": "fo_music_wgmusicplayer"
+                    },
+                    "item2": {
+                        "name": "Volver",
+                        "id": "back_fileopen"
+                    }
+                },
+                "fow_video": {
+                    "item1": {
+                        "name": "Volver",
+                        "id": "back_fileopen"
+                    }
+                },
+                "fow_zip": {
+                    "item1": {
+                        "name": "Volver",
+                        "id": "back_fileopen"
+                    }
+                },
+                "fow_other": {
+                    "item1": {
+                        "name": "Volver",
+                        "id": "back_fileopen"
+                    }
+                }
+            },
+            "itemcpd": {
+                "item1": {
+                    "name": "Actualizar",
+                    "id": "update"
+                },
+                "item2": {
+                    "name": "Pegar aquí",
+                    "id": "paste"
+                },
+                "item3": {
+                    "name": "Cancelar pegado",
+                    "id": "pastecancel"
+                },
+                "item4": {
+                    "name": "Volver",
+                    "id": "back"
+                }
+            }
+        }
+    },
+    "acts": {
+        "settings": {
+            "appinfo": {
+                "tabtext": "Acerca de",
+                "p1": {
+                    "item1": {
+                        "text": "Info de la app",
+                        "subtext": "Detalles de desarrollo y versión"
+                    },
+                    "item2": {
+                        "text": "Activación",
+                        "subtext": "Activa todas las funciones"
+                    },
+                    "item3": {
+                        "text": "Actualización",
+                        "subtext": "Comprobar actualizaciones"
+                    }
+                },
+                "p2": {
+                    "item1": {
+                        "text": "Copia de seguridad",
+                        "subtext": "Respaldar o restaurar ajustes"
+                    },
+                    "item2": {
+                        "text": "Restablecer app",
+                        "subtext": "Borrar todos los ajustes y datos"
+                    }
+                },
+                "p3": {
+                    "item1": {
+                        "text": "Grupo QQ",
+                        "subtext": "Unirse al grupo QQ oficial de WGPro"
+                    }
+                },
+                "run": {
+                    "clilogo": {
+                        "title": "Aplicación",
+                        "text": "[Nombre]\n${name}\n\n[Versión]\n${versionName}\n\n[Código]\n${versionCode}"
+                    },
+                    "appabout": {
+                        "title": "Info de la app",
+                        "text": "[Autor original]\n\nTypheye\n\n[Traducción ES/EN]\n\nChristian Cabrero (GPL-3.0)\n\n[Contacto original]\n\nQQ: 498978473\nEmail: typheye@typheye.com"
+                    },
+                    "appactive": {
+                        "title": "Activación",
+                        "text": "Activada"
+                    },
+                    "appupdate": {
+                        "title": "Actualización",
+                        "text": "Ya tienes la última versión"
+                    },
+                    "appbackup": {
+                        "title": "Copia de seguridad",
+                        "text": "Próximamente"
+                    },
+                    "appedit": {
+                        "title": "Perfil de dispositivo",
+                        "text": "Próximamente"
+                    },
+                    "appreset": {
+                        "title": "Restablecer app",
+                        "text": "Próximamente"
+                    },
+                    "joinqqun": {
+                        "title": "Grupo QQ",
+                        "text": "Unirse al grupo QQ oficial de WGPro",
+                        "uri": "https://qm.qq.com/q/l9bdfqRmRW"
+                    }
+                }
+            },
+            "appupdate": {
+                "tabtext": "Actualización",
+                "toinfo": "Toca para ver detalles",
+                "fail": "Error al cargar...",
+                "haveupdate": "Nueva versión disponible",
+                "noupdate": "Ya tienes la última versión",
+                "p1": {
+                    "item1": {
+                        "text": "Buscar updates",
+                        "subtext": "Comprobar actualizaciones ahora"
+                    },
+                    "item2": {
+                        "text": "Comprobación auto",
+                        "subtext": "Buscar actualizaciones al iniciar"
+                    }
+                },
+                "p2": {
+                    "item1": {
+                        "text": "Actualizar app",
+                        "subtext": "Cargando...",
+                        "sub": {
+                            "item1": {
+                                "text": "Tu versión",
+                                "subtext": "Cargando..."
+                            },
+                            "item2": {
+                                "text": "Última versión",
+                                "subtext": "Cargando..."
+                            },
+                            "item3": {
+                                "text": "Fecha",
+                                "subtext": "Cargando..."
+                            },
+                            "item4": {
+                                "text": "Novedades",
+                                "subtext": "Cargando..."
+                            },
+                            "item5": {
+                                "text": "Actualizar ahora",
+                                "subtext": "Toca para escanear el código QR"
+                            }
+                        }
+                    }
+                }
+            },
+            "taccount": {
+                "tabtext": "Cuenta Typheye",
+                "defname": "Sin sesión",
+                "errname": "Error al cargar",
+                "nonename": "Sin configurar",
+                "uidtext": "UID de cuenta",
+                "usernametext": "Apodo",
+                "userinfotext": "Biografía",
+                "loginerror": "Sesión caducada. Ve a Ajustes para iniciar sesión de nuevo",
+                "delusertext": "Para eliminar tu cuenta Typheye, escanea el código QR con tu móvil",
+                "p1": {
+                    "item1": {
+                        "text": "Biografía",
+                        "subtext": "Inicia sesión para editar tu perfil"
+                    },
+                    "item2": {
+                        "text": "Permitir auth",
+                        "subtext": "Autorizar el uso en otras apps"
+                    }
+                },
+                "p2": {
+                    "item1": {
+                        "text": "Cambiar apodo",
+                        "subtext": "Toca para cambiar tu apodo"
+                    },
+                    "item2": {
+                        "text": "Cambiar bio",
+                        "subtext": "Toca para cambiar tu biografía"
+                    }
+                },
+                "p3": {
+                    "item1": {
+                        "text": "Cerrar sesión",
+                        "subtext": "Salir de tu cuenta Typheye"
+                    },
+                    "item2": {
+                        "text": "Eliminar cuenta",
+                        "subtext": "Eliminar tu cuenta de forma permanente",
+                        "uri": "https://service.typheye.cn/site/user/center/delete/"
+                    }
+                }
+            },
+            "tserver": {
+                "tabtext": "Servicios Nube",
+                "p1": {
+                    "item1": {
+                        "text": "Anuncios",
+                        "subtext": "Ver anuncios publicados"
+                    },
+                    "item2": {
+                        "text": "Chat Reloj",
+                        "subtext": "Salas de chat anónimas"
+                    }
+                }
+            },
+            "tacclogin": {
+                "tabtext": "Iniciar sesión",
+                "switchway": "Acceso QR",
+                "err1": "La cuenta y la contraseña no pueden estar vacías",
+                "err2": "Error al iniciar sesión\nNo se pudo conectar al servidor",
+                "err3": "Error al iniciar sesión\n"
+            },
+            "taccqrlogin": {
+                "tabtext": "Iniciar sesión",
+                "switchway": "Contraseña",
+                "info1": "Esperando confirmación",
+                "err1": "La cuenta y la contraseña no pueden estar vacías",
+                "err2": "Error al iniciar sesión\nNo se pudo conectar al servidor",
+                "err3": "Error al iniciar sesión\n",
+                "err4": "Acceso rechazado por el usuario",
+                "err5": "Tiempo de espera agotado",
+                "err6": "Acceso cancelado por el usuario"
+            },
+            "tacceditnick": {
+                "tabtext": "Cambiar apodo",
+                "err1": "El apodo no puede estar vacío",
+                "err2": "Error al guardar\nNo se pudo conectar al servidor",
+                "err3": "Error al guardar\n"
+            },
+            "tacceditshuo": {
+                "tabtext": "Cambiar bio",
+                "err1": "La biografía no puede estar vacía",
+                "err2": "Error al guardar\nNo se pudo conectar al servidor",
+                "err3": "Error al guardar\n"
+            },
+            "textdisplay": {
+                "tabtext": "Lector de texto",
+                "p1": {
+                    "item1": {
+                        "text": "Guardar progreso",
+                        "subtext": "Recordar posición de lectura"
+                    },
+                    "item2": {
+                        "text": "Bloquear gesto",
+                        "subtext": "Desactivar paso de página táctil"
+                    },
+                    "item3": {
+                        "text": "Paso vertical",
+                        "subtext": "Pasar páginas arriba y abajo"
+                    }
+                },
+                "p2": {
+                    "item1": {
+                        "text": "Tamaño de fuente"
+                    },
+                    "item2": {
+                        "text": "Color de texto"
+                    },
+                    "item3": {
+                        "text": "Color de fondo"
+                    }
+                },
+                "p3": {
+                    "item1": {
+                        "text": "Teclado T9",
+                        "subtext": "Usar teclado numérico T9"
+                    },
+                    "item2": {
+                        "text": "Vibración larga",
+                        "subtext": "Vibración larga al pulsar teclas"
+                    }
+                }
+            },
+            "filemanger": {
+                "tabtext": "Archivos",
+                "p1": {
+                    "item1": {
+                        "text": "Mantener caché",
+                        "subtext": "Conservar portapapeles al copiar/cortar"
+                    }
+                }
+            },
+            "browser": {
+                "tabtext": "Navegador X1",
+                "p1": {
+                    "item1": {
+                        "text": "Ocultar depuración",
+                        "subtext": "No mostrar info de depuración"
+                    },
+                    "item2": {
+                        "text": "Página de inicio"
+                    }
+                }
+            },
+            "tdsize": {
+                "tabtext": "Tamaño de fuente",
+                "settips": "Tamaño:",
+                "demo": "Hola"
+            },
+            "tdcolor": {
+                "settips": "Color:",
+                "demo": "Hola"
+            }
+        },
+        "wgchat": {
+            "newRoom": "Nueva sala",
+            "room": {
+                "unsupportedMsg": "Este tipo de mensaje aún no es compatible",
+                "unknown": "Desconocido",
+                "admin": "Admin",
+                "typeshow": {
+                    "b11": "[Adjunto] Imagen",
+                    "b9": "[Adjunto] Audio",
+                    "b8": "[Adjunto] Vídeo",
+                    "b14": "[Adjunto] Archivo"
+                }
+            },
+            "pushmsg": {
+                "tabtext": "Enviar mensaje",
+                "tip1": "Inicia sesión con tu cuenta Typheye para enviar mensajes",
+                "err1": "El mensaje no puede estar vacío",
+                "err2": "Error al enviar\nNo se pudo conectar al servidor",
+                "err3": "Error al enviar\n"
+            },
+            "settings": {
+                "tabtext": "Chat Reloj",
+                "p1": {
+                    "item1": {
+                        "text": "Cambiar apodo",
+                        "subtext": "Ve a Cuenta Typheye para cambiarlo"
+                    }
+                }
+            }
+        },
+        "browser": {
+            "setdefuri": {
+                "tabtext": "Página de inicio"
+            }
+        },
+        "plugin": {
+            "recommended": "Extensiones Destacadas",
+            "project": {
+                "p10001": {
+                    "tabtext": "Transferencia",
+                    "uploadtiptabtext": "Subir archivo",
+                    "uploadtiptext": "Escanea el código QR para continuar",
+                    "uploadtipuri": "https://wgpro.typheye.cn/push/",
+                    "success": "Descarga completada\n\n[Ruta del archivo]\n",
+                    "err1": "El código no puede estar vacío y debe ser numérico",
+                    "err2": "Error al descargar\n",
+                    "err3": "Error al descargar\nSin conexión o código no válido"
+                }
+            }
+        },
+        "filemanger": {
+            "open": {
+                "imageshow": {
+                    "tabtext": "Visor de imágenes"
+                },
+                "textshow": {
+                    "tabtext": "Lector de texto",
+                    "err1": "Error al abrir\n",
+                    "err2": "Los archivos mayores de 5 MB aún no admiten vista previa"
+                }
+            }
+        },
+        "debug": {
+            "reqSuccess": "Petición exitosa",
+            "reqFail": "Petición fallida",
+            "statusCode": "Código de estado",
+            "errorCode": "Código de error",
+            "elapsed": "Tiempo",
+            "responseData": "Respuesta",
+            "errorInfo": "Detalles del error",
+            "storageStatus": "Estado",
+            "filePath": "Ruta",
+            "initStorage": "Inicializar",
+            "clearStorage": "Limpiar",
+            "setValue": "Guardar",
+            "getValue": "Leer",
+            "deleteKey": "Borrar clave",
+            "opResult": "Resultado",
+            "currentContent": "Contenido actual",
+            "opLog": "Registro",
+            "uninitialized": "Sin inicializar",
+            "initializing": "Inicializando...",
+            "initialized": "Inicializado",
+            "initFailed": "Error al inicializar",
+            "enterKey": "Introduce el nombre de la clave",
+            "loadingContent": "Cargando almacenamiento...",
+            "loadContentFail": "Error al leer almacenamiento"
+        }
+    },
+    "display": {
+        "home": {
+            "tabtext": "WGPro"
+        },
+        "systool": {
+            "tabtext": "Herramientas",
+            "p1": {
+                "item1": {
+                    "text": "Info del sistema",
+                    "subtext": "Datos del sistema y del dispositivo"
+                },
+                "item2": {
+                    "text": "Almacenamiento",
+                    "subtext": "Espacio disponible en el reloj"
+                },
+                "item3": {
+                    "text": "Test de pantalla",
+                    "subtext": "Comprobar colores y píxeles"
+                }
+            },
+            "run": {
+                "sysinfo": {
+                    "title": "Info del sistema",
+                    "text": "[Marca]\n${brand}\n\n[Fabricante]\n${manufacturer}\n\n[Modelo]\n${model}\n\n[Nombre en clave]\n${product}\n\n[Sistema OS]\n${osType}\n\n[Versión OS]\n${osVersionName}\n\n[Código OS]\n${osVersionCode}\n\n[Plataforma]\n${platformVersionName}\n\n[Cód. Plataforma]\n${platformVersionCode}\n\n[Idioma]\n${language}\n\n[Región]\n${region}\n\n[Nivel API]\n${APILevel}\n\n[Ancho pantalla]\n${screenWidth}\n\n[Alto pantalla]\n${screenHeight}\n\n[Densidad]\n${screenDensity}\n\n[Forma]\n${screenShape}\n\n[Tipo dispositivo]\n${deviceType}\n\n[ID único]\n${deviceId}\n\n[N.º de serie]\n${serial}"
+                },
+                "storagesize": {
+                    "title": "Almacenamiento",
+                    "availabletext": "Disponible | ${avasize} MB"
+                }
+            }
+        },
+        "filemanger": {
+            "tabtext": "Archivos",
+            "infotips": "Detalles",
+            "demoinfo": "[Nombre]\n${name}\n\n[Ruta]\n${uri}",
+            "p1": {
+                "item1": {
+                    "text": "Almacenamiento",
+                    "subtext": "/",
+                    "uri": "internal://files/mnt"
+                },
+                "item2": {
+                    "text": "Documentos",
+                    "subtext": "/Documents",
+                    "uri": "internal://files/mnt/Documents"
+                },
+                "item3": {
+                    "text": "Descargas",
+                    "subtext": "/Download",
+                    "uri": "internal://files/mnt/Download"
+                },
+                "item4": {
+                    "text": "Vídeos",
+                    "subtext": "/Movies",
+                    "uri": "internal://files/mnt/Movies"
+                },
+                "item5": {
+                    "text": "Música",
+                    "subtext": "/Music",
+                    "uri": "internal://files/mnt/Music"
+                },
+                "item6": {
+                    "text": "Imágenes",
+                    "subtext": "/Pictures",
+                    "uri": "internal://files/mnt/Pictures"
+                }
+            }
+        },
+        "wgchat": {
+            "tabtext": "Chat Reloj"
+        },
+        "browser": {
+            "tabtext": "Navegador X1"
+        },
+        "plugin": {
+            "tabtext": "Extensiones",
+            "p1": {
+                "item1": {
+                    "text": "Traductor",
+                    "id": "10000"
+                },
+                "item2": {
+                    "text": "Extensión 2",
+                    "id": "10000"
+                },
+                "item3": {
+                    "text": "Extensión 3",
+                    "id": "10000"
+                }
+            }
+        },
+        "more": {
+            "tabtext": "Más funciones",
+            "none": "No hay más funciones disponibles"
+        },
+        "settings": {
+            "tabtext": "Ajustes",
+            "p1": {
+                "item1": {
+                    "text": "Cuenta Typheye",
+                    "subtext": "Gestiona tu cuenta Typheye"
+                },
+                "item2": {
+                    "text": "Servicios Nube",
+                    "subtext": "Configura los servicios en la nube"
+                }
+            },
+            "p2": {
+                "item1": {
+                    "text": "Lector de texto",
+                    "subtext": "Ajustes de lectura y tipografía"
+                },
+                "item2": {
+                    "text": "Archivos",
+                    "subtext": "Preferencias del gestor de archivos"
+                },
+                "item3": {
+                    "text": "Navegador X1",
+                    "subtext": "Ajustes del navegador y página de inicio"
+                }
+            },
+            "p3": {
+                "item1": {
+                    "text": "Acerca de",
+                    "subtext": "Versión, actualizaciones y créditos"
+                },
+                "item2": {
+                    "text": "Info legal",
+                    "subtext": "Términos de servicio y privacidad"
+                }
+            },
+            "run": {
+                "browser": {
+                    "title": "Navegador X1",
+                    "text": "Próximamente",
+                    "needlogin": "Inicia sesión con tu cuenta Typheye para usar esta función"
+                },
+                "polinfo": {
+                    "title": "Info legal",
+                    "text": "Escanea el código QR para consultar la información legal de WGPro",
+                    "uri": "https://wgpro.typheye.cn/policies/"
+                }
+            }
+        }
+    },
+    "public": {
+        "tip": "Aviso",
+        "inittip": "¿Has leído y aceptas los",
+        "resettip": "¿Restablecer WGPro? Se borrarán todos los datos de la aplicación.",
+        "initpoli": "Términos de servicio y política de privacidad",
+        "comfirm": "Aceptar",
+        "cancel": "Cancelar",
+        "back": "Volver",
+        "exit": "Salir",
+        "ref": "Actualizar",
+        "wait": "Espera...",
+        "appexit": "¿Seguro que quieres salir?",
+        "tacclogout": "¿Seguro que quieres cerrar sesión?"
+    },
+    "edittip": {
+        "p10001": {
+            "text1": "Código de 6 dígitos"
+        },
+        "setdefuri": {
+            "text1": "URL de inicio"
+        },
+        "browser": {
+            "text1": "URL a visitar"
+        },
+        "addplug": {
+            "text1": "ID de extensión"
+        },
+        "addroom": {
+            "text1": "ID de sala"
+        },
+        "createroom": {
+            "text1": "Nombre e ID de sala"
+        },
+        "tacceditnick": {
+            "text1": "Introduce tu apodo"
+        },
+        "tacceditshuo": {
+            "text1": "Introduce tu biografía"
+        },
+        "tacclogin": {
+            "text1": "Cuenta y contraseña"
+        },
+        "taccqrlogin": {
+            "text1": "Escanea el código QR"
+        }
+    }
+}

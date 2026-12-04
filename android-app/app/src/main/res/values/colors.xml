@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand_primary">@color/monet_primary</color>
+    <color name="brand_soft">@color/monet_primary_container</color>
+    <color name="brand_on_soft">@color/monet_on_primary_container</color>
+    <!-- 一段式配色：页面背景与应用栏/导航栏一致 -->
+    <color name="surface_page">@color/surface_primary</color>
+    <color name="surface_primary">#FFFFFFFF</color>
+    <!-- 模拟设备页固定深色（模拟器页本身是深色，遮罩不能跟主题变白） -->
+    <color name="virtual_overlay">#FF000000</color>
+    <!-- 应用栏/导航栏毛玻璃底色（内容从下方透出） -->
+    <color name="surface_bar">#B3FFFFFF</color>
+    <color name="surface_secondary">#FFF0F2F5</color>
+    <!-- 搜索框描边（比 outline_soft 略深一点，让轮廓更清楚） -->
+    <color name="search_box_stroke">@color/monet_outline_variant</color>
+    <color name="web_progress_track">@color/monet_surface_variant</color>
+    <color name="surface_elevated">#FFFFFFFF</color>
+    <color name="profile_detail_sheet">@color/surface_page</color>
+    <color name="profile_card_pressed">@color/monet_surface_container_high</color>
+    <color name="profile_button_transparent">#66000000</color>
+    <color name="profile_loading_overlay">#E6F7F9FF</color>
+    <color name="outline_soft">@color/monet_outline_variant</color>
+    <color name="text_primary">@color/monet_on_surface</color>
+    <color name="text_secondary">@color/monet_on_surface_variant</color>
+    <color name="text_tertiary">@color/monet_outline</color>
+    <!-- 抽屉拖拽小横条：半透明，避免看起来像一块不透明的亮色块 -->
+    <color name="sheet_handle">#33000000</color>
+    <color name="status_success">#FF0B8F71</color>
+    <color name="status_success_soft">#FFDDF5EE</color>
+    <color name="status_warning">#FFB86B16</color>
+    <color name="status_warning_soft">#FFFFEED7</color>
+    <color name="status_danger">#FFD84A4A</color>
+    <!-- 编辑常用功能：删除区（淡红底 + 红虚线轮廓） -->
+    <color name="status_danger_soft">#17D84A4A</color>
+    <color name="status_danger_soft_active">#38D84A4A</color>
+    <color name="status_danger_muted">#FFC24A4A</color>
+    <color name="banner_blue">#FF3855C8</color>
+    <color name="banner_green">#FF087B67</color>
+    <color name="banner_coral">#FFB8495B</color>
+    <color name="banner_amber">#FF9A641B</color>
+    <color name="media_blue">#FFDCE5FF</color>
+    <color name="media_green">#FFD7F0E9</color>
+    <color name="media_coral">#FFFFE0E5</color>
+    <color name="media_amber">#FFFFE9C9</color>
+    <color name="tab_accent">@color/brand_primary</color>
+    <color name="tab_accent_th">@color/brand_soft</color>
+    <color name="tab">@color/surface_primary</color>
+    <color name="text_u1">@color/text_primary</color>
+    <color name="text_u2">@color/text_secondary</color>
+    <!-- 积分卡：固定色（不走莫奈主题属性）。浅/深色统一用同一个绿
+         （values-night 里给的是同一个值，留一处便于以后单独微调）。 -->
+    <!-- 进度填充区域内的反色文字：填充是亮色时用它（深色模式下 colorPrimary 是亮蓝，白字看不清） -->
+    <color name="text_on_fill">#FF17191E</color>
+    <color name="points_card_bg">#FF3FA878</color>
+    <color name="surface_container_lowest">#FFFFFFFF</color>
+    <color name="surface_container_low">#FFF7F8FA</color>
+    <color name="surface_container">#FFF0F2F5</color>
+    <color name="surface_container_high">#FFEAEDF1</color>
+    <color name="surface_container_highest">#FFE4E8ED</color>
+</resources>

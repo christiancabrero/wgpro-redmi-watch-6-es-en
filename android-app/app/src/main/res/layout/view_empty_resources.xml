@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.typheye.wgpro.ui.widget.WGProRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/resources_refresh" android:layout_width="match_parent" android:layout_height="match_parent">
+<androidx.core.widget.NestedScrollView
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/surface_page" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <LinearLayout android:id="@+id/resources_list" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical" />
+        <include android:id="@+id/resources_status" layout="@layout/view_stream_empty"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="0dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
+</com.typheye.wgpro.ui.widget.WGProRefreshLayout>

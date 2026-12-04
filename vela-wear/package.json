@@ -1,0 +1,38 @@
+{
+  "name": "wgpro-velawear",
+  "version": "3.26.11",
+  "description": "腕管Pro Vela 多设备统一构建",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node scripts/build.js p62",
+    "check": "node scripts/build.js --check",
+    "clean": "node scripts/clean.js",
+    "build": "node scripts/build.js all --build",
+    "build:device": "node scripts/build.js",
+    "release": "node scripts/build.js all",
+    "release:device": "node scripts/build.js",
+    "package:release": "node scripts/package-release.js",
+    "screenshots": "node scripts/render-device-screenshots.js",
+    "screenshots:compose": "COMPOSE_ONLY=1 node scripts/render-device-screenshots.js",
+    "watch": "aiot watch --open-nuttx",
+    "lint": "eslint --format codeframe --ext .ux,.js src/",
+    "lint:fix": "eslint --format codeframe --fix --ext .ux,.js src/"
+  },
+  "devDependencies": {
+    "@aiot-toolkit/velasim": "^0.1.23",
+    "aiot-toolkit": "^2.0.5",
+    "babel-eslint": "^10.0.1",
+    "eslint": "^6.8.0",
+    "eslint-plugin-ux": "^0.0.4"
+  },
+  "browserslist": [
+    "chrome 65"
+  ],
+  "dependencies": {
+    "@aiot-toolkit/jsc": "^1.0.8",
+    "less": "^4.4.0",
+    "less-loader": "^12.3.0"
+  }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 设备：与 ic_home / ic_person 同一套"单路径实心剪影"语言（表带 + 圆角表壳 + 挖空屏幕） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M9.3,2h5.4c0.5,0 0.92,0.36 0.99,0.85L16.1,5.2H7.9l0.41,-2.35C8.38,2.36 8.8,2 9.3,2zM7.7,6.3h8.6c1.6,0 2.9,1.3 2.9,2.9v6.6c0,1.6 -1.3,2.9 -2.9,2.9H7.7c-1.6,0 -2.9,-1.3 -2.9,-2.9V9.2c0,-1.6 1.3,-2.9 2.9,-2.9zM9.7,8.7c-0.55,0 -1,0.45 -1,1v5.6c0,0.55 0.45,1 1,1h4.6c0.55,0 1,-0.45 1,-1V9.7c0,-0.55 -0.45,-1 -1,-1zM9.3,18.8h5.4l0.39,2.35c0.07,0.49 -0.31,0.85 -0.99,0.85H9.3c-0.68,0 -1.06,-0.36 -0.99,-0.85z" />
+</vector>

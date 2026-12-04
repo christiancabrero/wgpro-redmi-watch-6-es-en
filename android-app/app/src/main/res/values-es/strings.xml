@@ -1,0 +1,1442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">WGPro</string>
+    <string name="add_device_empty_title" formatted="false">No se encontraron dispositivos</string>
+    <string name="add_device_empty_desc" formatted="false">Asegúrate de que el dispositivo esté encendido y cerca del móvil, y vuelve a escanear.</string>
+    <string name="app_language_title" formatted="false">Idioma</string>
+    <string name="app_language_system" formatted="false">Predeterminado del sistema</string>
+    <string name="app_language_es" formatted="false">Español</string>
+    <string name="app_language_en" formatted="false">English</string>
+    <string name="wg_s_0001" formatted="false">No se encontraron dispositivos</string>
+    <string name="wg_s_0002" formatted="false">Asegúrate de que el dispositivo esté encendido y cerca del teléfono, y vuelve a buscar.</string>
+    <string name="wg_s_0003" formatted="false">Música</string>
+    <string name="wg_s_0004" formatted="false">"  Quedan "</string>
+    <string name="wg_s_0005" formatted="false">"  (Completado)"</string>
+    <string name="wg_s_0006" formatted="false">" no estuvo listo en 40 s (puede que el motor no haya iniciado)"</string>
+    <string name="wg_s_0007" formatted="false">" | Dispositivo virtual"</string>
+    <string name="wg_s_0008" formatted="false">" | Disponible: "</string>
+    <string name="wg_s_0009" formatted="false">" · App Vela"</string>
+    <string name="wg_s_0010" formatted="false">" descargas"</string>
+    <string name="wg_s_0011" formatted="false">" descargas | "</string>
+    <string name="wg_s_0012" formatted="false">" apps. Toca una app para abrir, cerrar, recargar o desinstalar."</string>
+    <string name="wg_s_0013" formatted="false">" accesos directos. Elimina uno en Editar primero."</string>
+    <string name="wg_s_0014" formatted="false">" elementos: "</string>
+    <string name="wg_s_0015" formatted="false">" usuarios han destacado esta app"</string>
+    <string name="wg_s_0016" formatted="false">" usuarios han destacado este recurso. Encuéntralo rápido en Cuenta &gt; Recursos destacados."</string>
+    <string name="wg_s_0017" formatted="false">" minutos para completar la verificación."</string>
+    <string name="wg_s_0018" formatted="false">" min atrás"</string>
+    <string name="wg_s_0019" formatted="false">" dispositivos"</string>
+    <string name="wg_s_0020" formatted="false">" dispositivos virtuales. Detén uno primero e inténtalo de nuevo."</string>
+    <string name="wg_s_0021" formatted="false">" en "</string>
+    <string name="wg_s_0022" formatted="false">" días atrás"</string>
+    <string name="wg_s_0023" formatted="false">" falló"</string>
+    <string name="wg_s_0024" formatted="false">" bytes, puede exceder el límite de tramas del sistema invitado)"</string>
+    <string name="wg_s_0025" formatted="false">" podrá volver a interactuar con normalidad y enviarte mensajes privados."</string>
+    <string name="wg_s_0026" formatted="false">" h atrás"</string>
+    <string name="wg_s_0027" formatted="false">" enviado: "</string>
+    <string name="wg_s_0028" formatted="false">" copiado"</string>
+    <string name="wg_s_0029" formatted="false">" ya está actualizado."</string>
+    <string name="wg_s_0030" formatted="false">" no surtió efecto"</string>
+    <string name="wg_s_0031" formatted="false">" no surtió efecto: "</string>
+    <string name="wg_s_0032" formatted="false">" tareas de descarga fallidas/atascadas eliminadas.\n"</string>
+    <string name="wg_s_0033" formatted="false">" veces."</string>
+    <string name="wg_s_0034" formatted="false">"): "</string>
+    <string name="wg_s_0035" formatted="false">" veces (cuenta las descargas iniciadas mediante WGPro)."</string>
+    <string name="wg_s_0036" formatted="false">" s: no estuvo listo (puede que el motor no haya iniciado)"</string>
+    <string name="wg_s_0037" formatted="false">" puntos"</string>
+    <string name="wg_s_0038" formatted="false">" puntos para obtener “"</string>
+    <string name="wg_s_0039" formatted="false">" puntos), "</string>
+    <string name="wg_s_0040" formatted="false">" puntos, y el resto se añadirá a tus puntos disponibles."</string>
+    <string name="wg_s_0041" formatted="false">" tardó "</string>
+    <string name="wg_s_0042" formatted="false">" líneas) se exportará como archivo de texto, "</string>
+    <string name="wg_s_0043" formatted="false">: para probar el desplazamiento del contenido de la hoja inferior.\n</string>
+    <string name="wg_s_0044" formatted="false">" elemento"</string>
+    <string name="wg_s_0045" formatted="false">" elementos)"</string>
+    <string name="wg_s_0046" formatted="false">" primero="</string>
+    <string name="wg_s_0047" formatted="false">%.5f, %.5f · Satélites %d</string>
+    <string name="wg_s_0048" formatted="false">%d descargas  ·  %d destacados</string>
+    <string name="wg_s_0049" formatted="false">) ya está disponible!</string>
+    <string name="wg_s_0050" formatted="false">Se cierra automáticamente en 1,5 s</string>
+    <string name="wg_s_0051" formatted="false">AccMangerActivity (Gestión de cuenta)</string>
+    <string name="wg_s_0052" formatted="false">AccountListActivity (Historial / Favoritos)</string>
+    <string name="wg_s_0053" formatted="false">AddDeviceActivity (Añadir dispositivo)</string>
+    <string name="wg_s_0054" formatted="false">App de Android</string>
+    <string name="wg_s_0055" formatted="false">AppDetailActivity (Detalles de app)</string>
+    <string name="wg_s_0056" formatted="false">ChatActivity (Mensajes privados)</string>
+    <string name="wg_s_0057" formatted="false">ContactActivity (Bloqueados)</string>
+    <string name="wg_s_0058" formatted="false">ContactActivity (Contactos)</string>
+    <string name="wg_s_0059" formatted="false">CoreService en espera</string>
+    <string name="wg_s_0060" formatted="false">CrashActivity (Error)</string>
+    <string name="wg_s_0061" formatted="false">DynamicDetailActivity (Detalles de publicación)</string>
+    <string name="wg_s_0062" formatted="false">"Resultado de Fetch: "</string>
+    <string name="wg_s_0063" formatted="false">Hello Packet recibido, ¡vamos allá!</string>
+    <string name="wg_s_0064" formatted="false">MainActivity (Inicio)</string>
+    <string name="wg_s_0065" formatted="false">NotificationActivity (Notificaciones)</string>
+    <string name="wg_s_0066" formatted="false">OobeActivity (Asistente inicial)</string>
+    <string name="wg_s_0067" formatted="false">PreviewActivity (Vista previa)</string>
+    <string name="wg_s_0068" formatted="false">ID de QQ</string>
+    <string name="wg_s_0069" formatted="false">ResourceDetailActivity (Detalles de recurso)</string>
+    <string name="wg_s_0070" formatted="false">ScanQRActivity (Escáner QR)</string>
+    <string name="wg_s_0071" formatted="false">SettingsActivity (Ajustes)</string>
+    <string name="wg_s_0072" formatted="false">SplashActivity (Pantalla inicial)</string>
+    <string name="wg_s_0073" formatted="false">TestActivity (Depuración)</string>
+    <string name="wg_s_0074" formatted="false">Asistente de Typheye</string>
+    <string name="wg_s_0075" formatted="false">Plataforma de Apps Typheye</string>
+    <string name="wg_s_0076" formatted="false">Usuario de Typheye</string>
+    <string name="wg_s_0077" formatted="false">UserDetailActivity (Perfil de usuario)</string>
+    <string name="wg_s_0078" formatted="false">"El puerto VNC nunca estuvo listo: "</string>
+    <string name="wg_s_0079" formatted="false">"Error de autenticación VNC: "</string>
+    <string name="wg_s_0080" formatted="false">WebActivity (Navegador integrado)</string>
+    <string name="wg_s_0081" formatted="false">"Error de conexión WebSocket: "</string>
+    <string name="wg_s_0082" formatted="false">Handshake de WebSocket completado</string>
+    <string name="wg_s_0083" formatted="false">App de Xiaomi Vela</string>
+    <string name="wg_s_0084" formatted="false">[buildRequest] Completado</string>
+    <string name="wg_s_0085" formatted="false">"[ui] Apps invitadas: "</string>
+    <string name="wg_s_0086" formatted="false">[ui] Leyendo lista de apps invitadas…</string>
+    <string name="wg_s_0087" formatted="false">[ui] Leyendo estado del dispositivo…</string>
+    <string name="wg_s_0088" formatted="false">"[ui] VM "</string>
+    <string name="wg_s_0089" formatted="false">[(]\\s*(?:ID|No\\.?)\\s*#?\\s*[0-9]+\\s*[)]\\s*$</string>
+    <string name="wg_s_0090" formatted="false">\" en ejecución</string>
+    <string name="wg_s_0091" formatted="false">\n\nUna vez creado, podrás ejecutar el sistema de este dispositivo directamente en tu teléfono.</string>
+    <string name="wg_s_0092" formatted="false">\n\n¿Ir a la página del emulador para verlo?</string>
+    <string name="wg_s_0093" formatted="false">\n\nNovedades:\n</string>
+    <string name="wg_s_0094" formatted="false">\nIncluye la imagen del sistema y el motor.</string>
+    <string name="wg_s_0095" formatted="false">"\nFecha de publicación: "</string>
+    <string name="wg_s_0096" formatted="false">"\nUID del autor: "</string>
+    <string name="wg_s_0097" formatted="false">\nSi eres el titular de los derechos y consideras el contenido inapropiado, contáctanos para retirarlo.</string>
+    <string name="wg_s_0098" formatted="false">"\nID de datos: "</string>
+    <string name="wg_s_0099" formatted="false">"\nIdentificador: "</string>
+    <string name="wg_s_0100" formatted="false">\nManifiesto=</string>
+    <string name="wg_s_0101" formatted="false">\nImagen proporcionada por este editor; WGPro solo la ejecuta localmente.</string>
+    <string name="wg_s_0102" formatted="false">"\nTamaño de descarga: "</string>
+    <string name="wg_s_0103" formatted="false">"checkPermission: estado de Permission.DEVICE_MANAGER: "</string>
+    <string name="wg_s_0104" formatted="false">peer_uid=10000 (Oficial)</string>
+    <string name="wg_s_0105" formatted="false">target_uid=10000 (Oficial)</string>
+    <string name="wg_s_0106" formatted="false">d MMM yyyy HH:mm</string>
+    <string name="wg_s_0107" formatted="false">”.</string>
+    <string name="wg_s_0108" formatted="false">”.</string>
+    <string name="wg_s_0109" formatted="false">. Encuéntralas rápido en Cuenta &gt; Apps destacadas.</string>
+    <string name="wg_s_0110" formatted="false">“Instalar en dispositivo” aún no está disponible y llegará en una próxima versión</string>
+    <string name="wg_s_0111" formatted="false">” e instalar en su lugar?</string>
+    <string name="wg_s_0112" formatted="false">” a la lista de dispositivos.</string>
+    <string name="wg_s_0113" formatted="false">” (archivos descargados e historial de descargas).\n</string>
+    <string name="wg_s_0114" formatted="false">"”. Las apps instaladas y los datos se conservarán. "</string>
+    <string name="wg_s_0115" formatted="false">” requiere iniciar el emulador primero. ¿Iniciarlo ahora?</string>
+    <string name="wg_s_0116" formatted="false">0K</string>
+    <string name="wg_s_0117" formatted="false">Tres botones</string>
+    <string name="wg_s_0118" formatted="false">Subiendo</string>
+    <string name="wg_s_0119" formatted="false">Error al subir</string>
+    <string name="wg_s_0120" formatted="false">"Error al subir: "</string>
+    <string name="wg_s_0121" formatted="false">Error al enviar el informe</string>
+    <string name="wg_s_0122" formatted="false">Informe enviado</string>
+    <string name="wg_s_0123" formatted="false">El nodo de descarga de Shanghái está desactivado. Vuelve a obtener el enlace.</string>
+    <string name="wg_s_0124" formatted="false">Simular sin conexión en la próxima solicitud de red</string>
+    <string name="wg_s_0125" formatted="false">Simular sesión cerrada en la próxima solicitud autenticada</string>
+    <string name="wg_s_0126" formatted="false">Siguiente</string>
+    <string name="wg_s_0127" formatted="false">Desliza hacia abajo para recargar</string>
+    <string name="wg_s_0128" formatted="false">Se reiniciará la próxima vez que abras la página del emulador.</string>
+    <string name="wg_s_0129" formatted="false">Descargando</string>
+    <string name="wg_s_0130" formatted="false">El enlace de descarga caducó. Vuelve a descargar.</string>
+    <string name="wg_s_0131" formatted="false">Error de descarga</string>
+    <string name="wg_s_0132" formatted="false">Error de descarga, inténtalo más tarde</string>
+    <string name="wg_s_0133" formatted="false">Error de descarga, inténtalo más tarde.</string>
+    <string name="wg_s_0134" formatted="false">"Error de descarga: "</string>
+    <string name="wg_s_0135" formatted="false">Archivo descargado no encontrado</string>
+    <string name="wg_s_0136" formatted="false">Descargas</string>
+    <string name="wg_s_0137" formatted="false">Prueba de velocidad de descarga</string>
+    <string name="wg_s_0138" formatted="false">Gestor de descargas</string>
+    <string name="wg_s_0139" formatted="false">Enlace de descarga: https://wgpro.typheye.cn</string>
+    <string name="wg_s_0140" formatted="false">"La descarga requiere "</string>
+    <string name="wg_s_0141" formatted="false">Dejar de guardar historial</string>
+    <string name="wg_s_0142" formatted="false">¿Dejar de guardar el historial?</string>
+    <string name="wg_s_0143" formatted="false">No cancelable</string>
+    <string name="wg_s_0144" formatted="false">Ausente</string>
+    <string name="wg_s_0145" formatted="false">"Codificación no compatible: "</string>
+    <string name="wg_s_0146" formatted="false">Los mensajes privados con otros usuarios aparecerán aquí.</string>
+    <string name="wg_s_0147" formatted="false">Notificaciones relacionadas con tu cuenta</string>
+    <string name="wg_s_0148" formatted="false">Reportar</string>
+    <string name="wg_s_0149" formatted="false">Reporte resuelto</string>
+    <string name="wg_s_0150" formatted="false">Reporte rechazado</string>
+    <string name="wg_s_0151" formatted="false">Los mensajes de reportes muestran títulos propios y su progreso y resultado se sincronizan aquí continuamente.</string>
+    <string name="wg_s_0152" formatted="false">Reportar usuario</string>
+    <string name="wg_s_0153" formatted="false">Resultado de prueba de API en la nube</string>
+    <string name="wg_s_0154" formatted="false">El servidor no devolvió un ID de sesión válido. Actualiza e inténtalo de nuevo.</string>
+    <string name="wg_s_0155" formatted="false">Movimientos</string>
+    <string name="wg_s_0156" formatted="false">"Brillo ajustado a "</string>
+    <string name="wg_s_0157" formatted="false">"Brillo: "</string>
+    <string name="wg_s_0158" formatted="false">Solo borra el historial local de este dispositivo; no afecta a la otra persona.</string>
+    <string name="wg_s_0159" formatted="false">Solo borra los mensajes del sistema guardados en este dispositivo; no elimina las notificaciones en la nube.</string>
+    <string name="wg_s_0160" formatted="false">Importar imagen local</string>
+    <string name="wg_s_0161" formatted="false">Elegir de la galería</string>
+    <string name="wg_s_0162" formatted="false">Más tarde</string>
+    <string name="wg_s_0163" formatted="false">Nota de sesión</string>
+    <string name="wg_s_0164" formatted="false">Nota de sesión guardada.</string>
+    <string name="wg_s_0165" formatted="false">Sesión caducada</string>
+    <string name="wg_s_0166" formatted="false">Sesión caducada; se borró el estado de inicio de sesión local</string>
+    <string name="wg_s_0167" formatted="false">Gestión de sesiones</string>
+    <string name="wg_s_0168" formatted="false">Detalles de la sesión</string>
+    <string name="wg_s_0169" formatted="false">Lecturas de sensores</string>
+    <string name="wg_s_0170" formatted="false">Ubicación</string>
+    <string name="wg_s_0171" formatted="false">"Ubicación establecida en "</string>
+    <string name="wg_s_0172" formatted="false">"Ubicación: "</string>
+    <string name="wg_s_0173" formatted="false">Los usuarios que hayas bloqueado aparecerán aquí; puedes desbloquearlos en cualquier momento.</string>
+    <string name="wg_s_0174" formatted="false">Usar</string>
+    <string name="wg_s_0175" formatted="false">Usar código de canje</string>
+    <string name="wg_s_0176" formatted="false">Los dispositivos y navegadores con sesión iniciada en la misma cuenta de Typheye aparecerán aquí.</string>
+    <string name="wg_s_0177" formatted="false">Pagar con puntos</string>
+    <string name="wg_s_0178" formatted="false">Abrir en el navegador del sistema</string>
+    <string name="wg_s_0179" formatted="false">Guardar</string>
+    <string name="wg_s_0180" formatted="false">"Error al guardar la descarga: "</string>
+    <string name="wg_s_0181" formatted="false">Guardando</string>
+    <string name="wg_s_0182" formatted="false">"Error al guardar en la ubicación seleccionada: "</string>
+    <string name="wg_s_0183" formatted="false">Guardar en el teléfono</string>
+    <string name="wg_s_0184" formatted="false">"Error al guardar localmente: "</string>
+    <string name="wg_s_0185" formatted="false">Error al guardar localmente: el archivo descargado no tiene nombre sha256</string>
+    <string name="wg_s_0186" formatted="false">Guardar en el dispositivo</string>
+    <string name="wg_s_0187" formatted="false">Error al guardar</string>
+    <string name="wg_s_0188" formatted="false">Editar nota de sesión</string>
+    <string name="wg_s_0189" formatted="false">Editar nota</string>
+    <string name="wg_s_0190" formatted="false">Error al actualizar</string>
+    <string name="wg_s_0191" formatted="false">"Error al actualizar: "</string>
+    <string name="wg_s_0192" formatted="false">Actualizado</string>
+    <string name="wg_s_0193" formatted="false">Editar apodo</string>
+    <string name="wg_s_0194" formatted="false">Editar biografía</string>
+    <string name="wg_s_0195" formatted="false">Editar nota del dispositivo</string>
+    <string name="wg_s_0196" formatted="false">Detener</string>
+    <string name="wg_s_0197" formatted="false">Detener instancia actual</string>
+    <string name="wg_s_0198" formatted="false">Permitir inicio de sesión</string>
+    <string name="wg_s_0199" formatted="false">Metadatos</string>
+    <string name="wg_s_0200" formatted="false">Cargando</string>
+    <string name="wg_s_0201" formatted="false">Detén primero otros dispositivos virtuales</string>
+    <string name="wg_s_0202" formatted="false">Luz</string>
+    <string name="wg_s_0203" formatted="false">No molestar desactivado</string>
+    <string name="wg_s_0204" formatted="false">No molestar activado</string>
+    <string name="wg_s_0205" formatted="false">Gratis</string>
+    <string name="wg_s_0206" formatted="false">Canjear</string>
+    <string name="wg_s_0207" formatted="false">Código de canje</string>
+    <string name="wg_s_0208" formatted="false">Los puntos del código de canje pagarán este pedido (</string>
+    <string name="wg_s_0209" formatted="false">Error al canjear</string>
+    <string name="wg_s_0210" formatted="false">Los puntos canjeados se pueden usar de inmediato para obtener apps y recursos.</string>
+    <string name="wg_s_0211" formatted="false">Canjeado, +</string>
+    <string name="wg_s_0212" formatted="false">Canjear puntos</string>
+    <string name="wg_s_0213" formatted="false">Anuncio</string>
+    <string name="wg_s_0214" formatted="false">"Aviso  "</string>
+    <string name="wg_s_0215" formatted="false">"Total: "</string>
+    <string name="wg_s_0216" formatted="false">Acerca de WGPro</string>
+    <string name="wg_s_0217" formatted="false">Acerca de “Mensajes del sistema”</string>
+    <string name="wg_s_0218" formatted="false">Apagar</string>
+    <string name="wg_s_0219" formatted="false">Error al apagar</string>
+    <string name="wg_s_0220" formatted="false">Los usuarios que sigas aparecerán aquí.</string>
+    <string name="wg_s_0221" formatted="false">Seguir usuario</string>
+    <string name="wg_s_0222" formatted="false">Desactivar No molestar</string>
+    <string name="wg_s_0223" formatted="false">Al desactivarlo, se restaurarán las notificaciones de Android y los indicadores de inicio para mensajes del sistema y privados.</string>
+    <string name="wg_s_0224" formatted="false">Al desactivarlo, ver publicaciones, apps y recursos dejará de subir historial de navegación.</string>
+    <string name="wg_s_0225" formatted="false">Apagar sistema invitado</string>
+    <string name="wg_s_0226" formatted="false">Apagar sistema invitado (poweroff)</string>
+    <string name="wg_s_0227" formatted="false">Otro</string>
+    <string name="wg_s_0228" formatted="false">Información de memoria</string>
+    <string name="wg_s_0229" formatted="false">Contenido</string>
+    <string name="wg_s_0230" formatted="false">No se puede abrir el contenido en este momento</string>
+    <string name="wg_s_0231" formatted="false">"Contenido: "</string>
+    <string name="wg_s_0232" formatted="false">Cancelar</string>
+    <string name="wg_s_0233" formatted="false">Error de escritura</string>
+    <string name="wg_s_0234" formatted="false">Texto para escribir en el portapapeles invitado</string>
+    <string name="wg_s_0235" formatted="false">Preparando build request</string>
+    <string name="wg_s_0236" formatted="false">Preparando descarga</string>
+    <string name="wg_s_0237" formatted="false">Preparando creación de future</string>
+    <string name="wg_s_0238" formatted="false">Compartir</string>
+    <string name="wg_s_0239" formatted="false">Compartir en</string>
+    <string name="wg_s_0240" formatted="false">Compartir publicación</string>
+    <string name="wg_s_0241" formatted="false">Error al compartir</string>
+    <string name="wg_s_0242" formatted="false">Compartir enlace de la app</string>
+    <string name="wg_s_0243" formatted="false">Compartir con amigos</string>
+    <string name="wg_s_0244" formatted="false">Compartir enlace del recurso</string>
+    <string name="wg_s_0245" formatted="false">Categoría</string>
+    <string name="wg_s_0246" formatted="false">Clasificación</string>
+    <string name="wg_s_0247" formatted="false">Selector de lista</string>
+    <string name="wg_s_0248" formatted="false">Ahora mismo</string>
+    <string name="wg_s_0249" formatted="false">Centro de creadores</string>
+    <string name="wg_s_0250" formatted="false">Creador</string>
+    <string name="wg_s_0251" formatted="false">Creador verificado</string>
+    <string name="wg_s_0252" formatted="false">Crear</string>
+    <string name="wg_s_0253" formatted="false">Creando cuerpo de solicitud GET</string>
+    <string name="wg_s_0254" formatted="false">Creando cuerpo de solicitud POST</string>
+    <string name="wg_s_0255" formatted="false">Creando cliente OkHttp</string>
+    <string name="wg_s_0256" formatted="false">Error al crear</string>
+    <string name="wg_s_0257" formatted="false">"Error al crear: "</string>
+    <string name="wg_s_0258" formatted="false">Creado</string>
+    <string name="wg_s_0259" formatted="false">Fecha de creación</string>
+    <string name="wg_s_0260" formatted="false">Crear dispositivo</string>
+    <string name="wg_s_0261" formatted="false">Eliminando</string>
+    <string name="wg_s_0262" formatted="false">Eliminar publicación</string>
+    <string name="wg_s_0263" formatted="false">Una vez eliminado, no se podrá recuperar.</string>
+    <string name="wg_s_0264" formatted="false">Este mensaje solo se eliminará del historial de tu cuenta; no afecta a la otra persona.</string>
+    <string name="wg_s_0265" formatted="false">Este mensaje solo se eliminará del historial de notificaciones de tu cuenta.</string>
+    <string name="wg_s_0266" formatted="false">Error al eliminar</string>
+    <string name="wg_s_0267" formatted="false">"Error al eliminar: "</string>
+    <string name="wg_s_0268" formatted="false">Error al eliminar, inténtalo más tarde</string>
+    <string name="wg_s_0269" formatted="false">"Error al eliminar: "</string>
+    <string name="wg_s_0270" formatted="false">Eliminar mensaje</string>
+    <string name="wg_s_0271" formatted="false">Eliminar mensaje del sistema</string>
+    <string name="wg_s_0272" formatted="false">Eliminar registro</string>
+    <string name="wg_s_0273" formatted="false">Eliminar imagen</string>
+    <string name="wg_s_0274" formatted="false">Actualizar</string>
+    <string name="wg_s_0275" formatted="false">"Error al actualizar la conexión del dispositivo: "</string>
+    <string name="wg_s_0276" formatted="false">Ir</string>
+    <string name="wg_s_0277" formatted="false">"Portapapeles: "</string>
+    <string name="wg_s_0278" formatted="false">Destacar</string>
+    <string name="wg_s_0279" formatted="false">Cargando (</string>
+    <string name="wg_s_0280" formatted="false">Error al cargar</string>
+    <string name="wg_s_0281" formatted="false">Error al cargar, inténtalo más tarde</string>
+    <string name="wg_s_0282" formatted="false">Acelerómetro</string>
+    <string name="wg_s_0283" formatted="false">"Aceleración: "</string>
+    <string name="wg_s_0284" formatted="false">Metadatos de publicación</string>
+    <string name="wg_s_0285" formatted="false">Error al cargar publicaciones</string>
+    <string name="wg_s_0286" formatted="false">La publicación ya no está visible</string>
+    <string name="wg_s_0287" formatted="false">Publicación no disponible</string>
+    <string name="wg_s_0288" formatted="false">Acciones de publicación</string>
+    <string name="wg_s_0289" formatted="false">ID de publicación no válido. Actualiza e inténtalo de nuevo.</string>
+    <string name="wg_s_0290" formatted="false">Nombre del paquete</string>
+    <string name="wg_s_0291" formatted="false">Estás a punto de abrir otra app. ¿Continuar?</string>
+    <string name="wg_s_0292" formatted="false">Desinstalar</string>
+    <string name="wg_s_0293" formatted="false">Desinstalar app</string>
+    <string name="wg_s_0294" formatted="false">Historial</string>
+    <string name="wg_s_0295" formatted="false">Opciones del historial</string>
+    <string name="wg_s_0296" formatted="false">Contenido del archivo comprimido no válido</string>
+    <string name="wg_s_0297" formatted="false">Activar</string>
+    <string name="wg_s_0298" formatted="false">Iniciar sesión</string>
+    <string name="wg_s_0299" formatted="false">"Error al codificar parámetros: "</string>
+    <string name="wg_s_0300" formatted="false">"Publicado "</string>
+    <string name="wg_s_0301" formatted="false">Publicar contenido</string>
+    <string name="wg_s_0302" formatted="false">Las publicaciones que crees aparecerán aquí.</string>
+    <string name="wg_s_0303" formatted="false">Las apps publicadas aparecerán aquí.</string>
+    <string name="wg_s_0304" formatted="false">Los recursos publicados aparecerán aquí.</string>
+    <string name="wg_s_0305" formatted="false">Autor</string>
+    <string name="wg_s_0306" formatted="false">Publicar recurso</string>
+    <string name="wg_s_0307" formatted="false">Nueva versión disponible</string>
+    <string name="wg_s_0308" formatted="false">Error al enviar</string>
+    <string name="wg_s_0309" formatted="false">"Enviado: "</string>
+    <string name="wg_s_0310" formatted="false">"Error al enviar el mensaje: "</string>
+    <string name="wg_s_0311" formatted="false">"Remitente: "</string>
+    <string name="wg_s_0312" formatted="false">Cancelar</string>
+    <string name="wg_s_0313" formatted="false">Cancelar descarga</string>
+    <string name="wg_s_0314" formatted="false">Dejar de seguir</string>
+    <string name="wg_s_0315" formatted="false">"Al desbloquear, "</string>
+    <string name="wg_s_0316" formatted="false">Desbloquear</string>
+    <string name="wg_s_0317" formatted="false">Quitar destacado</string>
+    <string name="wg_s_0318" formatted="false">El otro dispositivo ya puede iniciar sesión.</string>
+    <string name="wg_s_0319" formatted="false">"Además, "</string>
+    <string name="wg_s_0320" formatted="false">Solo se eliminará el paquete de imagen descargado. Los dispositivos ya creados se conservarán y los de Dispositivos virtuales no se verán afectados.</string>
+    <string name="wg_s_0321" formatted="false">Solo tiene un botón \"Entendido\".</string>
+    <string name="wg_s_0322" formatted="false">Solo un botón de confirmación</string>
+    <string name="wg_s_0323" formatted="false">Solo texto del cuerpo</string>
+    <string name="wg_s_0324" formatted="false">Solo se puede cerrar con el botón</string>
+    <string name="wg_s_0325" formatted="false">Puedes enviarlo al desarrollador para diagnosticar problemas.</string>
+    <string name="wg_s_0326" formatted="false">Disponible | Mi Fitness</string>
+    <string name="wg_s_0327" formatted="false">Memoria disponible insuficiente. Detén primero otros dispositivos virtuales.</string>
+    <string name="wg_s_0328" formatted="false">Puntos disponibles</string>
+    <string name="wg_s_0329" formatted="false">"Solo puede ejecutarse un dispositivo virtual a la vez. ¿Detener el que está en ejecución "</string>
+    <string name="wg_s_0330" formatted="false">Iniciar</string>
+    <string name="wg_s_0331" formatted="false">Iniciando… (rápido si los recursos están listos)</string>
+    <string name="wg_s_0332" formatted="false">"Error al iniciar: "</string>
+    <string name="wg_s_0333" formatted="false">Iniciar e instalar</string>
+    <string name="wg_s_0334" formatted="false">Pantalla de inicio → Principal</string>
+    <string name="wg_s_0335" formatted="false">Al activarlo, podrás acceder a la depuración en los ajustes avanzados y registrar llamadas API e información de diagnóstico.</string>
+    <string name="wg_s_0336" formatted="false">Activar modo desarrollador</string>
+    <string name="wg_s_0337" formatted="false">Respuesta vacía</string>
+    <string name="wg_s_0338" formatted="false">Falta request_id o qr_code_url en la respuesta</string>
+    <string name="wg_s_0339" formatted="false">"Error al analizar la respuesta: "</string>
+    <string name="wg_s_0340" formatted="false">Vuelve a ver publicaciones, apps y recursos recientes</string>
+    <string name="wg_s_0341" formatted="false">Imagen</string>
+    <string name="wg_s_0342" formatted="false">Error al procesar la imagen</string>
+    <string name="wg_s_0343" formatted="false">Imagen guardada en el álbum Typheye de tu galería.</string>
+    <string name="wg_s_0344" formatted="false">Presente</string>
+    <string name="wg_s_0345" formatted="false">Toca \"Obtener\" en los detalles de una app para empezar a descargar.</string>
+    <string name="wg_s_0346" formatted="false">Cuerpo de solicitud base creado</string>
+    <string name="wg_s_0347" formatted="false">Procesando</string>
+    <string name="wg_s_0348" formatted="false">"Error al procesar evento en tiempo real: "</string>
+    <string name="wg_s_0349" formatted="false">Nota</string>
+    <string name="wg_s_0350" formatted="false">Nota actualizada</string>
+    <string name="wg_s_0351" formatted="false">Copiar</string>
+    <string name="wg_s_0352" formatted="false">Copiar enlace</string>
+    <string name="wg_s_0353" formatted="false">Error</string>
+    <string name="wg_s_0354" formatted="false">"Error: "</string>
+    <string name="wg_s_0355" formatted="false">Error al guardar el avatar</string>
+    <string name="wg_s_0356" formatted="false">"Error al obtener info del avatar: "</string>
+    <string name="wg_s_0357" formatted="false">"Error al analizar info del avatar: "</string>
+    <string name="wg_s_0358" formatted="false">Avatar eliminado</string>
+    <string name="wg_s_0359" formatted="false">El avatar debe ser una imagen JPG, PNG o WebP de menos de 3 MB</string>
+    <string name="wg_s_0360" formatted="false">"Error al actualizar el avatar: "</string>
+    <string name="wg_s_0361" formatted="false">Avatar actualizado</string>
+    <string name="wg_s_0362" formatted="false">Error de conexión segura. Inténtalo más tarde.</string>
+    <string name="wg_s_0363" formatted="false">Instalar en…</string>
+    <string name="wg_s_0364" formatted="false">Para instalar en \"</string>
+    <string name="wg_s_0365" formatted="false">Instalar en el teléfono</string>
+    <string name="wg_s_0366" formatted="false">"El tamaño del paquete es de aprox. "</string>
+    <string name="wg_s_0367" formatted="false">Error de instalación</string>
+    <string name="wg_s_0368" formatted="false">Instalado</string>
+    <string name="wg_s_0369" formatted="false">Instalado: %s\n</string>
+    <string name="wg_s_0370" formatted="false">Origen de instalación: %s\n</string>
+    <string name="wg_s_0371" formatted="false">Instalación interrumpida</string>
+    <string name="wg_s_0372" formatted="false">Puedes cancelar durante la instalación.</string>
+    <string name="wg_s_0373" formatted="false">Listo</string>
+    <string name="wg_s_0374" formatted="false">Canal en tiempo real conectado</string>
+    <string name="wg_s_0375" formatted="false">El canal en tiempo real reportó sesión expirada</string>
+    <string name="wg_s_0376" formatted="false">"Fallo al sondear el canal en tiempo real; usando sondeo HTTP: "</string>
+    <string name="wg_s_0377" formatted="false">"Canal en tiempo real desconectado (intento "</string>
+    <string name="wg_s_0378" formatted="false">El canal en tiempo real falló repetidamente; usando sondeo HTTP, reintento en 5 min</string>
+    <string name="wg_s_0379" formatted="false">Config. del canal en tiempo real: enabled=</string>
+    <string name="wg_s_0380" formatted="false">Error del canal en tiempo real: code=</string>
+    <string name="wg_s_0381" formatted="false">Versión del cliente</string>
+    <string name="wg_s_0382" formatted="false">"Puerto adb del invitado "</string>
+    <string name="wg_s_0383" formatted="false">Error en el handshake de adbd del invitado</string>
+    <string name="wg_s_0384" formatted="false">adbd del invitado desconectado</string>
+    <string name="wg_s_0385" formatted="false">adbd del invitado no responde</string>
+    <string name="wg_s_0386" formatted="false">adbd del invitado requiere autenticación (este emulador no admite modo sin autenticación)</string>
+    <string name="wg_s_0387" formatted="false">Servicio sync del invitado no está listo</string>
+    <string name="wg_s_0388" formatted="false">El invitado canceló el servicio sync</string>
+    <string name="wg_s_0389" formatted="false">"Error de instalación en el invitado: "</string>
+    <string name="wg_s_0390" formatted="false">El invitado rechazó el servicio sync</string>
+    <string name="wg_s_0391" formatted="false">Comando de invitado (único)</string>
+    <string name="wg_s_0392" formatted="false">El invitado se está apagando</string>
+    <string name="wg_s_0393" formatted="false">El invitado se está reiniciando</string>
+    <string name="wg_s_0394" formatted="false">El invitado está ocupado (hay otra instalación en curso). Inténtalo más tarde.</string>
+    <string name="wg_s_0395" formatted="false">El sistema invitado se apagará y el motor del emulador también podría cerrarse (vuelve a entrar en esta página para iniciarlo).</string>
+    <string name="wg_s_0396" formatted="false">El sistema invitado se reiniciará. La pantalla se interrumpirá brevemente y volverá automáticamente.</string>
+    <string name="wg_s_0397" formatted="false">Otro usuario</string>
+    <string name="wg_s_0398" formatted="false">Importar app externa</string>
+    <string name="wg_s_0399" formatted="false">Error al importar</string>
+    <string name="wg_s_0400" formatted="false">"Error al importar: "</string>
+    <string name="wg_s_0401" formatted="false">Importación completa; dispositivo virtual creado</string>
+    <string name="wg_s_0402" formatted="false">Exportar</string>
+    <string name="wg_s_0403" formatted="false">Error al exportar</string>
+    <string name="wg_s_0404" formatted="false">Exportar registros del emulador</string>
+    <string name="wg_s_0405" formatted="false">"Se desinstalará "</string>
+    <string name="wg_s_0406" formatted="false">"Se usarán los puntos del código de canje para pagar "</string>
+    <string name="wg_s_0407" formatted="false">Se detendrá el emulador de \"</string>
+    <string name="wg_s_0408" formatted="false">Se detendrá la descarga y se eliminarán los archivos parciales. Podrás volver a obtenerlo desde la página de detalles.</string>
+    <string name="wg_s_0409" formatted="false">Se detendrá la instancia actual del dispositivo virtual. Los recursos creados se conservarán.</string>
+    <string name="wg_s_0410" formatted="false">Se eliminará \"</string>
+    <string name="wg_s_0411" formatted="false">"Se eliminará todo: "</string>
+    <string name="wg_s_0412" formatted="false">Se eliminará todo el historial de navegación de publicaciones, apps y recursos.</string>
+    <string name="wg_s_0413" formatted="false">Se eliminarán todos los chats directos y mensajes del sistema de la cuenta actual.</string>
+    <string name="wg_s_0414" formatted="false">"Se descontarán "</string>
+    <string name="wg_s_0415" formatted="false">Se añadirá \"</string>
+    <string name="wg_s_0416" formatted="false">Se exportará el registro completo de este dispositivo (</string>
+    <string name="wg_s_0417" formatted="false">Se borrarán la caché del navegador integrado, los archivos temporales y la caché de la API en la nube</string>
+    <string name="wg_s_0418" formatted="false">Destacar esta app</string>
+    <string name="wg_s_0419" formatted="false">Quitar app de destacados</string>
+    <string name="wg_s_0420" formatted="false">Destacar este recurso</string>
+    <string name="wg_s_0421" formatted="false">Quitar recurso de destacados</string>
+    <string name="wg_s_0422" formatted="false">Mi Fitness</string>
+    <string name="wg_s_0423" formatted="false">Pantalla apagada, toca para activar</string>
+    <string name="wg_s_0424" formatted="false">Bloquear</string>
+    <string name="wg_s_0425" formatted="false">Expandir</string>
+    <string name="wg_s_0426" formatted="false">Pantalla de registro de fallos</string>
+    <string name="wg_s_0427" formatted="false">Registro de fallos (envío manual)</string>
+    <string name="wg_s_0428" formatted="false">Enviado (sin respuesta del invitado)</string>
+    <string name="wg_s_0429" formatted="false">Los recursos, apps e imágenes del emulador descargados se conservan.</string>
+    <string name="wg_s_0430" formatted="false">Guardado en la ubicación seleccionada</string>
+    <string name="wg_s_0431" formatted="false">Guardado en la galería</string>
+    <string name="wg_s_0432" formatted="false">Detenido</string>
+    <string name="wg_s_0433" formatted="false">Instancia actual detenida</string>
+    <string name="wg_s_0434" formatted="false">Inicio de sesión aprobado</string>
+    <string name="wg_s_0435" formatted="false">Completa</string>
+    <string name="wg_s_0436" formatted="false">Apagado</string>
+    <string name="wg_s_0437" formatted="false">Siguiendo</string>
+    <string name="wg_s_0438" formatted="false">Ahora sigues a este usuario</string>
+    <string name="wg_s_0439" formatted="false">Copiado al portapapeles del invitado</string>
+    <string name="wg_s_0440" formatted="false">Eliminado</string>
+    <string name="wg_s_0441" formatted="false">Imagen eliminada</string>
+    <string name="wg_s_0442" formatted="false">Añadido a destacados</string>
+    <string name="wg_s_0443" formatted="false">Cancelado</string>
+    <string name="wg_s_0444" formatted="false">Dejaste de seguir</string>
+    <string name="wg_s_0445" formatted="false">Agotado</string>
+    <string name="wg_s_0446" formatted="false">Copiado</string>
+    <string name="wg_s_0447" formatted="false">" ya no está disponible"</string>
+    <string name="wg_s_0448" formatted="false">"Instalado e iniciado: "</string>
+    <string name="wg_s_0449" formatted="false">"Instalado: "</string>
+    <string name="wg_s_0450" formatted="false">Completado</string>
+    <string name="wg_s_0451" formatted="false">Las descargas completadas aparecerán aquí.</string>
+    <string name="wg_s_0452" formatted="false">Usuarios bloqueados (requiere iniciar sesión)</string>
+    <string name="wg_s_0453" formatted="false">Usuario bloqueado</string>
+    <string name="wg_s_0454" formatted="false">Activado</string>
+    <string name="wg_s_0455" formatted="false">"Iniciando instalación en "</string>
+    <string name="wg_s_0456" formatted="false">Restaurado al nombre automático del dispositivo.</string>
+    <string name="wg_s_0457" formatted="false">"Se descontaron "</string>
+    <string name="wg_s_0458" formatted="false">Inicio de sesión rechazado</string>
+    <string name="wg_s_0459" formatted="false">Enviado e instalación ejecutada (sin respuesta del invitado en 120 s; revisa el registro del motor)</string>
+    <string name="wg_s_0460" formatted="false">Retirado</string>
+    <string name="wg_s_0461" formatted="false">Desconectado</string>
+    <string name="wg_s_0462" formatted="false">En pausa</string>
+    <string name="wg_s_0463" formatted="false">Ya hay una instancia en ejecución; esperando confirmación</string>
+    <string name="wg_s_0464" formatted="false">Ya hay un dispositivo virtual en ejecución</string>
+    <string name="wg_s_0465" formatted="false">Borrado</string>
+    <string name="wg_s_0466" formatted="false">Quitado de destacados</string>
+    <string name="wg_s_0467" formatted="false">Eliminado</string>
+    <string name="wg_s_0468" formatted="false">Quitado de destacados</string>
+    <string name="wg_s_0469" formatted="false">Finalizado</string>
+    <string name="wg_s_0470" formatted="false">Detenido</string>
+    <string name="wg_s_0471" formatted="false">Reanudado</string>
+    <string name="wg_s_0472" formatted="false">Configurado</string>
+    <string name="wg_s_0473" formatted="false">Leído</string>
+    <string name="wg_s_0474" formatted="false">Los elementos comprados no se volverán a cobrar; podrás volver a obtenerlos más adelante.</string>
+    <string name="wg_s_0475" formatted="false">Conectado</string>
+    <string name="wg_s_0476" formatted="false">Sesión cerrada</string>
+    <string name="wg_s_0477" formatted="false">Entregado</string>
+    <string name="wg_s_0478" formatted="false">He leído y acepto</string>
+    <string name="wg_s_0479" formatted="false">Conectado a la instancia en ejecución</string>
+    <string name="wg_s_0480" formatted="false">Con campo de texto</string>
+    <string name="wg_s_0481" formatted="false">A</string>
+    <string name="wg_s_0482" formatted="false">Error al cargar apps</string>
+    <string name="wg_s_0483" formatted="false">Nombre del paquete: %s\n</string>
+    <string name="wg_s_0484" formatted="false">Nombre de la app</string>
+    <string name="wg_s_0485" formatted="false">Tamaño de la app: %s\n</string>
+    <string name="wg_s_0486" formatted="false">App ya no visible</string>
+    <string name="wg_s_0487" formatted="false">App no disponible</string>
+    <string name="wg_s_0488" formatted="false">Apps recomendadas</string>
+    <string name="wg_s_0489" formatted="false">Acciones de la app</string>
+    <string name="wg_s_0490" formatted="false">El catálogo de apps está vacío por ahora</string>
+    <string name="wg_s_0491" formatted="false">Tipo de app</string>
+    <string name="wg_s_0492" formatted="false">Detalles de la app</string>
+    <string name="wg_s_0493" formatted="false">Nav. inferior · Inicio / Dispositivos / Cuenta</string>
+    <string name="wg_s_0494" formatted="false">Ejemplos de hojas inferiores</string>
+    <string name="wg_s_0495" formatted="false">Modo desarrollador activado</string>
+    <string name="wg_s_0496" formatted="false">Desarrollador verificado</string>
+    <string name="wg_s_0497" formatted="false">Activar</string>
+    <string name="wg_s_0498" formatted="false">Activar No molestar</string>
+    <string name="wg_s_0499" formatted="false">Al activarlo, al abrir páginas de detalles se seguirá registrando el historial de navegación.</string>
+    <string name="wg_s_0500" formatted="false">Al activarlo, se silenciarán las notificaciones de Android de mensajes del sistema y chats directos, y se ocultará el punto rojo del icono de notificaciones.</string>
+    <string name="wg_s_0501" formatted="false">Activar registro de historial</string>
+    <string name="wg_s_0502" formatted="false">¿Activar el registro de historial?</string>
+    <string name="wg_s_0503" formatted="false">Iniciando llamada OkHttp</string>
+    <string name="wg_s_0504" formatted="false">¡Escucha de mensajes iniciada!</string>
+    <string name="wg_s_0505" formatted="false">Código abierto</string>
+    <string name="wg_s_0506" formatted="false">Reporte de fallos</string>
+    <string name="wg_s_0507" formatted="false">gRPC del motor no está listo (el dispositivo virtual puede seguir arrancando; espera a que aparezca la pantalla)</string>
+    <string name="wg_s_0508" formatted="false">Extracción del motor incompleta (probablemente falta espacio). Libera almacenamiento e inténtalo de nuevo.</string>
+    <string name="wg_s_0509" formatted="false">Se cerrará la sesión de tu cuenta Typheye actual de inmediato.</string>
+    <string name="wg_s_0510" formatted="false">"Actualmente "</string>
+    <string name="wg_s_0511" formatted="false">No hay descargas activas</string>
+    <string name="wg_s_0512" formatted="false">No se encontró contenido de registro de fallos.</string>
+    <string name="wg_s_0513" formatted="false">"La versión actual "</string>
+    <string name="wg_s_0514" formatted="false">La sesión ha expirado; se inició sesión en otro dispositivo.</string>
+    <string name="wg_s_0515" formatted="false">Se ha borrado el historial de mensajes del sistema en este dispositivo.</string>
+    <string name="wg_s_0516" formatted="false">La sesión en este dispositivo ha expirado. Inicia sesión de nuevo.</string>
+    <string name="wg_s_0517" formatted="false">La cuenta actual no es una sesión V2</string>
+    <string name="wg_s_0518" formatted="false">Frecuencia cardíaca</string>
+    <string name="wg_s_0519" formatted="false">Encuentra rápido tus apps destacadas</string>
+    <string name="wg_s_0520" formatted="false">Encuentra rápido tus recursos destacados</string>
+    <string name="wg_s_0521" formatted="false">¿Seguro que quieres salir de la app?</string>
+    <string name="wg_s_0522" formatted="false">¿Seguro que quieres volver a la guía inicial?</string>
+    <string name="wg_s_0523" formatted="false">Gracias por tus comentarios. Hemos recibido este registro de fallos.</string>
+    <string name="wg_s_0524" formatted="false">"Éxito: "</string>
+    <string name="wg_s_0525" formatted="false">Yo</string>
+    <string name="wg_s_0526" formatted="false">¡Estoy usando WGPro y te lo recomiendo!\n</string>
+    <string name="wg_s_0527" formatted="false">Mis publicaciones</string>
+    <string name="wg_s_0528" formatted="false">Mis favoritos</string>
+    <string name="wg_s_0529" formatted="false">Mis favoritos · Publicaciones</string>
+    <string name="wg_s_0530" formatted="false">No se puede abrir el archivo seleccionado</string>
+    <string name="wg_s_0531" formatted="false">Saluda para empezar a chatear.</string>
+    <string name="wg_s_0532" formatted="false">Abrir</string>
+    <string name="wg_s_0533" formatted="false">"Abierto "</string>
+    <string name="wg_s_0534" formatted="false">Abrir conversación con este usuario</string>
+    <string name="wg_s_0535" formatted="false">Abrir detalles de la publicación</string>
+    <string name="wg_s_0536" formatted="false">Abrir app externa</string>
+    <string name="wg_s_0537" formatted="false">Abrir perfil del usuario</string>
+    <string name="wg_s_0538" formatted="false">Abrir con</string>
+    <string name="wg_s_0539" formatted="false">Abrir página web del Centro de cuentas</string>
+    <string name="wg_s_0540" formatted="false">Abrir detalles del recurso</string>
+    <string name="wg_s_0541" formatted="false">Se usan primero los puntos de regalo; el resto se descuenta de los puntos disponibles.</string>
+    <string name="wg_s_0542" formatted="false">Ejecutar</string>
+    <string name="wg_s_0543" formatted="false">Escanear QR</string>
+    <string name="wg_s_0544" formatted="false">Escanear código QR</string>
+    <string name="wg_s_0545" formatted="false">Buscar dispositivos cercanos</string>
+    <string name="wg_s_0546" formatted="false">El escáner QR no está disponible en pantalla dividida. Sal de este modo e inténtalo de nuevo.</string>
+    <string name="wg_s_0547" formatted="false">Escanea para abrir apps, recursos y páginas compartidas</string>
+    <string name="wg_s_0548" formatted="false">Autorización por QR</string>
+    <string name="wg_s_0549" formatted="false">Pedir a otro que pague</string>
+    <string name="wg_s_0550" formatted="false">Envía el enlace de esta app a un amigo para que la obtenga por ti.</string>
+    <string name="wg_s_0551" formatted="false">Envía el enlace de este recurso a un amigo para que lo obtenga por ti.</string>
+    <string name="wg_s_0552" formatted="false">Contraer</string>
+    <string name="wg_s_0553" formatted="false">Obtener registros del invitado</string>
+    <string name="wg_s_0554" formatted="false">Rechazar</string>
+    <string name="wg_s_0555" formatted="false">Arrastra aquí para eliminar</string>
+    <string name="wg_s_0556" formatted="false">" — comando enviado"</string>
+    <string name="wg_s_0557" formatted="false">"Canal de comandos no disponible: "</string>
+    <string name="wg_s_0558" formatted="false">Busca publicaciones, apps, recursos y usuarios por palabra clave.</string>
+    <string name="wg_s_0559" formatted="false">Prueba con otra palabra clave.</string>
+    <string name="wg_s_0560" formatted="false">Falta información de usuario o sesión en la respuesta. Escanea de nuevo.</string>
+    <string name="wg_s_0561" formatted="false">Recomendado</string>
+    <string name="wg_s_0562" formatted="false">"El invitado se desconectó al enviar (carga de trama "</string>
+    <string name="wg_s_0563" formatted="false">"Error al enviar: "</string>
+    <string name="wg_s_0564" formatted="false">Aviso</string>
+    <string name="wg_s_0565" formatted="false">"Error en el handshake: "</string>
+    <string name="wg_s_0566" formatted="false">Buscar</string>
+    <string name="wg_s_0567" formatted="false">Las palabras clave buscadas aparecerán aquí.</string>
+    <string name="wg_s_0568" formatted="false">Retirar</string>
+    <string name="wg_s_0569" formatted="false">Retirando</string>
+    <string name="wg_s_0570" formatted="false">Al retirarlo, ambos verán \"Mensaje retirado\" y no se podrá deshacer.</string>
+    <string name="wg_s_0571" formatted="false">Al retirarlo, el comentario dejará de mostrarse y no se podrá deshacer.</string>
+    <string name="wg_s_0572" formatted="false">Error al retirar</string>
+    <string name="wg_s_0573" formatted="false">Retirar mensaje</string>
+    <string name="wg_s_0574" formatted="false">Retirar comentario</string>
+    <string name="wg_s_0575" formatted="false">Acciones</string>
+    <string name="wg_s_0576" formatted="false">Error en la operación</string>
+    <string name="wg_s_0577" formatted="false">Error en la operación. Inténtalo de nuevo más tarde.</string>
+    <string name="wg_s_0578" formatted="false">Operación completada</string>
+    <string name="wg_s_0579" formatted="false">Operación exitosa</string>
+    <string name="wg_s_0580" formatted="false">"Mensaje recibido: "</string>
+    <string name="wg_s_0581" formatted="false">"Mensaje recibido de longitud "</string>
+    <string name="wg_s_0582" formatted="false">Guarda publicaciones para encontrarlas rápidamente aquí.</string>
+    <string name="wg_s_0583" formatted="false">Todas tus publicaciones guardadas están aquí</string>
+    <string name="wg_s_0584" formatted="false">Iniciar \"</string>
+    <string name="wg_s_0585" formatted="false">Descargando</string>
+    <string name="wg_s_0586" formatted="false">"ID de datos: "</string>
+    <string name="wg_s_0587" formatted="false">Archivo</string>
+    <string name="wg_s_0588" formatted="false">Descarga de archivo</string>
+    <string name="wg_s_0589" formatted="false">Progreso de descargas y avisos de finalización</string>
+    <string name="wg_s_0590" formatted="false">El archivo no existe</string>
+    <string name="wg_s_0591" formatted="false">Nombre del archivo</string>
+    <string name="wg_s_0592" formatted="false">"Tamaño aprox. del archivo: "</string>
+    <string name="wg_s_0593" formatted="false">Texto</string>
+    <string name="wg_s_0594" formatted="false">"Desconectado: "</string>
+    <string name="wg_s_0595" formatted="false">Guía de inicio</string>
+    <string name="wg_s_0596" formatted="false">Los mensajes nuevos seguirán apareciendo aquí.</string>
+    <string name="wg_s_0597" formatted="false">"Novedades · "</string>
+    <string name="wg_s_0598" formatted="false">Alertas de mensajes nuevos reanudadas.</string>
+    <string name="wg_s_0599" formatted="false">Alertas de mensajes nuevos pausadas.</string>
+    <string name="wg_s_0600" formatted="false">Las notificaciones del sistema y mensajes directos aparecerán aquí.</string>
+    <string name="wg_s_0601" formatted="false">La nueva imagen de fondo ya está aplicada.</string>
+    <string name="wg_s_0602" formatted="false">Orientación</string>
+    <string name="wg_s_0603" formatted="false">"Orientación: "</string>
+    <string name="wg_s_0604" formatted="false">Sin registros de fallos</string>
+    <string name="wg_s_0605" formatted="false">Sin título + texto + Aceptar</string>
+    <string name="wg_s_0606" formatted="false">No se puede guardar</string>
+    <string name="wg_s_0607" formatted="false">No se puede escribir en la ubicación seleccionada</string>
+    <string name="wg_s_0608" formatted="false">No se puede crear el directorio temporal de descargas</string>
+    <string name="wg_s_0609" formatted="false">No se puede crear el directorio de descargas</string>
+    <string name="wg_s_0610" formatted="false">No se puede crear el directorio de importación local</string>
+    <string name="wg_s_0611" formatted="false">No se puede crear el ticket de inicio de sesión web</string>
+    <string name="wg_s_0612" formatted="false">No se puede crear el directorio de ejecución</string>
+    <string name="wg_s_0613" formatted="false">No se puede cargar el perfil del usuario</string>
+    <string name="wg_s_0614" formatted="false">No se puede sincronizar el inicio de sesión web. Comprueba tu conexión.</string>
+    <string name="wg_s_0615" formatted="false">"No se puede procesar el enlace: "</string>
+    <string name="wg_s_0616" formatted="false">No se puede guardar la sesión de forma segura</string>
+    <string name="wg_s_0617" formatted="false">No se puede instalar</string>
+    <string name="wg_s_0618" formatted="false">No se puede abrir</string>
+    <string name="wg_s_0619" formatted="false">"No se puede abrir el enlace de descarga: "</string>
+    <string name="wg_s_0620" formatted="false">No se puede abrir el diálogo para guardar archivo</string>
+    <string name="wg_s_0621" formatted="false">No se puede abrir el selector de archivos</string>
+    <string name="wg_s_0622" formatted="false">No se pueden abrir los detalles</string>
+    <string name="wg_s_0623" formatted="false">No se puede abrir el recurso</string>
+    <string name="wg_s_0624" formatted="false">No se puede abrir el enlace</string>
+    <string name="wg_s_0625" formatted="false">"No se puede abrir: "</string>
+    <string name="wg_s_0626" formatted="false">No se puede escanear el código QR</string>
+    <string name="wg_s_0627" formatted="false">No se puede guardar el archivo descargado por SHA-256</string>
+    <string name="wg_s_0628" formatted="false">No se puede enviar el ticket de inicio de sesión web</string>
+    <string name="wg_s_0629" formatted="false">No se puede obtener el enlace de descarga</string>
+    <string name="wg_s_0630" formatted="false">No se puede resolver el dominio del servidor. Comprueba tu red o cambia de VPN e inténtalo de nuevo.</string>
+    <string name="wg_s_0631" formatted="false">No se puede analizar el ticket de inicio de sesión web</string>
+    <string name="wg_s_0632" formatted="false">No se puede calcular el SHA-256</string>
+    <string name="wg_s_0633" formatted="false">No se reconoce la solicitud de autorización de inicio de sesión</string>
+    <string name="wg_s_0634" formatted="false">No se puede leer la imagen seleccionada</string>
+    <string name="wg_s_0635" formatted="false">No se puede leer el archivo seleccionado</string>
+    <string name="wg_s_0636" formatted="false">No se puede conectar al adbd del huésped</string>
+    <string name="wg_s_0637" formatted="false">No se puede conectar con el servicio de actualizaciones</string>
+    <string name="wg_s_0638" formatted="false">No se puede conectar al servidor. Es posible que el DNS aún almacene la dirección anterior. Cambia de red o desactiva la VPN e inténtalo de nuevo.</string>
+    <string name="wg_s_0639" formatted="false">No se puede conectar al servidor. Comprueba tu conexión.</string>
+    <string name="wg_s_0640" formatted="false">No se puede verificar la solicitud</string>
+    <string name="wg_s_0641" formatted="false">Información de registros</string>
+    <string name="wg_s_0642" formatted="false">Registros exportados</string>
+    <string name="wg_s_0643" formatted="false">"Hora: "</string>
+    <string name="wg_s_0644" formatted="false">Apps destacadas</string>
+    <string name="wg_s_0645" formatted="false">Destaca apps para encontrarlas rápidamente aquí.</string>
+    <string name="wg_s_0646" formatted="false">Recursos destacados</string>
+    <string name="wg_s_0647" formatted="false">Destaca recursos para encontrarlos rápidamente aquí.</string>
+    <string name="wg_s_0648" formatted="false">¿Descargar este archivo?\n</string>
+    <string name="wg_s_0649" formatted="false">El apodo no puede estar vacío</string>
+    <string name="wg_s_0650" formatted="false">"Error al actualizar el apodo: "</string>
+    <string name="wg_s_0651" formatted="false">Apodo actualizado</string>
+    <string name="wg_s_0652" formatted="false">Pausar / Reanudar</string>
+    <string name="wg_s_0653" formatted="false">Sin descripción</string>
+    <string name="wg_s_0654" formatted="false">Sin descripción.</string>
+    <string name="wg_s_0655" formatted="false">Sin información</string>
+    <string name="wg_s_0656" formatted="false">Sin contenido</string>
+    <string name="wg_s_0657" formatted="false">No hay modelos disponibles</string>
+    <string name="wg_s_0658" formatted="false">No hay enlace de imagen disponible</string>
+    <string name="wg_s_0659" formatted="false">Sin portada</string>
+    <string name="wg_s_0660" formatted="false">No hay sesiones activas</string>
+    <string name="wg_s_0661" formatted="false">Sin descripción de la app.</string>
+    <string name="wg_s_0662" formatted="false">No hay más detalles de la sesión</string>
+    <string name="wg_s_0663" formatted="false">No hay más información</string>
+    <string name="wg_s_0664" formatted="false">No hay más información pública.</string>
+    <string name="wg_s_0665" formatted="false">No hay dispositivos virtuales</string>
+    <string name="wg_s_0666" formatted="false">Sin mensajes</string>
+    <string name="wg_s_0667" formatted="false">Sin notificaciones del sistema</string>
+    <string name="wg_s_0668" formatted="false">Sin registros de comunicación del dispositivo</string>
+    <string name="wg_s_0669" formatted="false">Sin descripción detallada</string>
+    <string name="wg_s_0670" formatted="false">Sin registros de depuración</string>
+    <string name="wg_s_0671" formatted="false">No se pueden cargar los mensajes ahora</string>
+    <string name="wg_s_0672" formatted="false">Tamaño del paquete no disponible.</string>
+    <string name="wg_s_0673" formatted="false">Información de versión no disponible.</string>
+    <string name="wg_s_0674" formatted="false">Más información</string>
+    <string name="wg_s_0675" formatted="false">Más acciones</string>
+    <string name="wg_s_0676" formatted="false">Cambiar avatar</string>
+    <string name="wg_s_0677" formatted="false">Cambiar imagen de fondo</string>
+    <string name="wg_s_0678" formatted="false">"Actualizado: "</string>
+    <string name="wg_s_0679" formatted="false">Fecha de actualización</string>
+    <string name="wg_s_0680" formatted="false">Actualizado: %s\n\n</string>
+    <string name="wg_s_0681" formatted="false">SDK mínimo: %d\n</string>
+    <string name="wg_s_0682" formatted="false">Última actividad</string>
+    <string name="wg_s_0683" formatted="false">"Hasta "</string>
+    <string name="wg_s_0684" formatted="false">"Última versión "</string>
+    <string name="wg_s_0685" formatted="false">Diálogo estándar de dos botones</string>
+    <string name="wg_s_0686" formatted="false">Disponible</string>
+    <string name="wg_s_0687" formatted="false">Nueva versión disponible</string>
+    <string name="wg_s_0688" formatted="false">Actualización disponible</string>
+    <string name="wg_s_0689" formatted="false">Quienes te sigan aparecerán aquí.</string>
+    <string name="wg_s_0690" formatted="false">"Formato de respuesta del servidor no válido: "</string>
+    <string name="wg_s_0691" formatted="false">La respuesta del servidor no incluye el estado de la sesión</string>
+    <string name="wg_s_0692" formatted="false">El servidor devolvió una URL de inicio de sesión web no confiable</string>
+    <string name="wg_s_0693" formatted="false">El servidor devolvió un estado de sesión desconocido</string>
+    <string name="wg_s_0694" formatted="false">Error del servidor</string>
+    <string name="wg_s_0695" formatted="false">"Error del servidor: "</string>
+    <string name="wg_s_0696" formatted="false">El servidor no admite VNC sin autenticación</string>
+    <string name="wg_s_0697" formatted="false">Información del servicio</string>
+    <string name="wg_s_0698" formatted="false">Respuesta anómala del servicio</string>
+    <string name="wg_s_0699" formatted="false">Sin cargar</string>
+    <string name="wg_s_0700" formatted="false">Contenido sin título</string>
+    <string name="wg_s_0701" formatted="false">App sin nombre</string>
+    <string name="wg_s_0702" formatted="false">Modelo sin nombre</string>
+    <string name="wg_s_0703" formatted="false">Recurso sin nombre</string>
+    <string name="wg_s_0704" formatted="false">Desactivado</string>
+    <string name="wg_s_0705" formatted="false">No se encontró ninguna app compatible</string>
+    <string name="wg_s_0706" formatted="false">No se encontró ningún navegador disponible</string>
+    <string name="wg_s_0707" formatted="false">Usuario no encontrado</string>
+    <string name="wg_s_0708" formatted="false">Sesión no iniciada</string>
+    <string name="wg_s_0709" formatted="false">Simulación sin sesión desactivada</string>
+    <string name="wg_s_0710" formatted="false">Simulación sin sesión activada</string>
+    <string name="wg_s_0711" formatted="false">Desconocido</string>
+    <string name="wg_s_0712" formatted="false">"Acción desconocida: "</string>
+    <string name="wg_s_0713" formatted="false">Motivo desconocido</string>
+    <string name="wg_s_0714" formatted="false">Autor desconocido</string>
+    <string name="wg_s_0715" formatted="false">App desconocida</string>
+    <string name="wg_s_0716" formatted="false">Hora desconocida</string>
+    <string name="wg_s_0717" formatted="false">Origen desconocido</string>
+    <string name="wg_s_0718" formatted="false">"Mensaje del servidor desconocido: "</string>
+    <string name="wg_s_0719" formatted="false">Dispositivo desconocido</string>
+    <string name="wg_s_0720" formatted="false">Recurso desconocido</string>
+    <string name="wg_s_0721" formatted="false">Error desconocido</string>
+    <string name="wg_s_0722" formatted="false">Desconocido (</string>
+    <string name="wg_s_0723" formatted="false">No se pudo obtener la cookie</string>
+    <string name="wg_s_0724" formatted="false">No se pudo obtener la información del usuario</string>
+    <string name="wg_s_0725" formatted="false">No tienes esta app. Consíguela primero en la app antes de descargarla.</string>
+    <string name="wg_s_0726" formatted="false">Sin configurar</string>
+    <string name="wg_s_0727" formatted="false">No leído</string>
+    <string name="wg_s_0728" formatted="false">Paquete local no encontrado. Completa la descarga antes de pulsar \"Instalar en…\".</string>
+    <string name="wg_s_0729" formatted="false">"Paquete local no encontrado: "</string>
+    <string name="wg_s_0730" formatted="false">Archivo local no encontrado</string>
+    <string name="wg_s_0731" formatted="false">Archivo local no encontrado. Descárgalo de nuevo.</string>
+    <string name="wg_s_0732" formatted="false">Error al leer la sesión local</string>
+    <string name="wg_s_0733" formatted="false">Historial de chat local borrado.</string>
+    <string name="wg_s_0734" formatted="false">Este dispositivo</string>
+    <string name="wg_s_0735" formatted="false">Se ha rechazado esta solicitud de inicio de sesión.</string>
+    <string name="wg_s_0736" formatted="false">Se rechazó la solicitud de inicio de sesión</string>
+    <string name="wg_s_0737" formatted="false">Esta página</string>
+    <string name="wg_s_0738" formatted="false">Falta información del modelo</string>
+    <string name="wg_s_0739" formatted="false">Error al obtener la información del modelo</string>
+    <string name="wg_s_0740" formatted="false">ID del modelo</string>
+    <string name="wg_s_0741" formatted="false">Los modelos aún se están cargando. Inténtalo en un momento.</string>
+    <string name="wg_s_0742" formatted="false">"Modelo: "</string>
+    <string name="wg_s_0743" formatted="false">Permiso Permission.DEVICE_MANAGER concedido</string>
+    <string name="wg_s_0744" formatted="false">Aviso de origen</string>
+    <string name="wg_s_0745" formatted="false">Información de origen</string>
+    <string name="wg_s_0746" formatted="false">Arquitectura</string>
+    <string name="wg_s_0747" formatted="false">Ver resultado de la denuncia</string>
+    <string name="wg_s_0748" formatted="false">Ver publicación</string>
+    <string name="wg_s_0749" formatted="false">Ver progreso</string>
+    <string name="wg_s_0750" formatted="false">Ver ID</string>
+    <string name="wg_s_0751" formatted="false">Ver descargas en curso y completadas</string>
+    <string name="wg_s_0752" formatted="false">Ver mensaje</string>
+    <string name="wg_s_0753" formatted="false">Ver perfil del usuario</string>
+    <string name="wg_s_0754" formatted="false">Ver comentarios relacionados</string>
+    <string name="wg_s_0755" formatted="false">Ver seguidores</string>
+    <string name="wg_s_0756" formatted="false">Ver detalles del dispositivo</string>
+    <string name="wg_s_0757" formatted="false">Ver detalles</string>
+    <string name="wg_s_0758" formatted="false">Ver información detallada</string>
+    <string name="wg_s_0759" formatted="false">Ver recurso</string>
+    <string name="wg_s_0760" formatted="false">Ver notificaciones</string>
+    <string name="wg_s_0761" formatted="false">Ver motivo del rechazo</string>
+    <string name="wg_s_0762" formatted="false">Marcar como leído</string>
+    <string name="wg_s_0763" formatted="false">Marcar como no leído</string>
+    <string name="wg_s_0764" formatted="false">Este mensaje dejará de mostrar la insignia de no leído.</string>
+    <string name="wg_s_0765" formatted="false">Este mensaje mostrará una insignia de no leído con el número 1.</string>
+    <string name="wg_s_0766" formatted="false">Título + texto + 3 botones</string>
+    <string name="wg_s_0767" formatted="false">Título + texto + 1 botón</string>
+    <string name="wg_s_0768" formatted="false">Título + texto + Aceptar/Cancelar</string>
+    <string name="wg_s_0769" formatted="false">Título + campo de texto + Aceptar</string>
+    <string name="wg_s_0770" formatted="false">Título + lista de opciones</string>
+    <string name="wg_s_0771" formatted="false">"Título: "</string>
+    <string name="wg_s_0772" formatted="false">"Límite de accesos directos alcanzado. Puedes añadir hasta "</string>
+    <string name="wg_s_0773" formatted="false">"Error al comprobar permisos: "</string>
+    <string name="wg_s_0774" formatted="false">Hay una nueva versión disponible. ¿Quieres actualizar ahora?</string>
+    <string name="wg_s_0775" formatted="false">Se detectó una anomalía en la cuenta. Revísala de inmediato.</string>
+    <string name="wg_s_0776" formatted="false">Emulador creado. Vuelve a la pestaña Dispositivos para verlo (puedes crear varios dispositivos desde la misma imagen).</string>
+    <string name="wg_s_0777" formatted="false">Emulador no iniciado</string>
+    <string name="wg_s_0778" formatted="false">Simulación de actualización desactivada</string>
+    <string name="wg_s_0779" formatted="false">Simulación de actualización activada</string>
+    <string name="wg_s_0780" formatted="false">Dispositivos virtuales</string>
+    <string name="wg_s_0781" formatted="false">Notificación persistente mientras un dispositivo virtual está activo</string>
+    <string name="wg_s_0782" formatted="false">Subiendo avatar...</string>
+    <string name="wg_s_0783" formatted="false">Subiendo registro de fallos, espera…</string>
+    <string name="wg_s_0784" formatted="false">Subiendo imagen de fondo...</string>
+    <string name="wg_s_0785" formatted="false">Descargando…</string>
+    <string name="wg_s_0786" formatted="false">Guardando...</string>
+    <string name="wg_s_0787" formatted="false">Guardando nota...</string>
+    <string name="wg_s_0788" formatted="false">Actualizando apodo...</string>
+    <string name="wg_s_0789" formatted="false">Actualizando biografía...</string>
+    <string name="wg_s_0790" formatted="false">Siguiendo...</string>
+    <string name="wg_s_0791" formatted="false">Preparando descarga...</string>
+    <string name="wg_s_0792" formatted="false">Preparando descarga…</string>
+    <string name="wg_s_0793" formatted="false">Creando</string>
+    <string name="wg_s_0794" formatted="false">Creando emulador…</string>
+    <string name="wg_s_0795" formatted="false">Eliminando mensaje...</string>
+    <string name="wg_s_0796" formatted="false">Eliminando notificación del sistema...</string>
+    <string name="wg_s_0797" formatted="false">Cargando…</string>
+    <string name="wg_s_0798" formatted="false">Dejando de seguir...</string>
+    <string name="wg_s_0799" formatted="false">Enviando código de verificación a tu correo, espera…</string>
+    <string name="wg_s_0800" formatted="false">Iniciando dispositivo virtual, espera…</string>
+    <string name="wg_s_0801" formatted="false">Activando…</string>
+    <string name="wg_s_0802" formatted="false">Procesando...</string>
+    <string name="wg_s_0803" formatted="false">Procesando…</string>
+    <string name="wg_s_0804" formatted="false">Instalando</string>
+    <string name="wg_s_0805" formatted="false">Instalando en \"</string>
+    <string name="wg_s_0806" formatted="false">Importando</string>
+    <string name="wg_s_0807" formatted="false">Importando emulador…</string>
+    <string name="wg_s_0808" formatted="false">Retirando...</string>
+    <string name="wg_s_0809" formatted="false">Retirando comentario...</string>
+    <string name="wg_s_0810" formatted="false">Actualizando destacado...</string>
+    <string name="wg_s_0811" formatted="false">En revisión</string>
+    <string name="wg_s_0812" formatted="false">Probando velocidad (</string>
+    <string name="wg_s_0813" formatted="false">Probando velocidad (1/</string>
+    <string name="wg_s_0814" formatted="false">Probando velocidad…</string>
+    <string name="wg_s_0815" formatted="false">Borrando caché...</string>
+    <string name="wg_s_0816" formatted="false">Borrando historial del chat...</string>
+    <string name="wg_s_0817" formatted="false">Generando solicitud de inicio de sesión...</string>
+    <string name="wg_s_0818" formatted="false">Iniciando sesión...</string>
+    <string name="wg_s_0819" formatted="false">Eliminando avatar...</string>
+    <string name="wg_s_0820" formatted="false">Eliminando imagen de fondo...</string>
+    <string name="wg_s_0821" formatted="false">Área desplazable cuando el texto es largo</string>
+    <string name="wg_s_0822" formatted="false">"Esta app "</string>
+    <string name="wg_s_0823" formatted="false">Esta app es de \"</string>
+    <string name="wg_s_0824" formatted="false">Este recurso es de \"</string>
+    <string name="wg_s_0825" formatted="false">No hay registros para enviar</string>
+    <string name="wg_s_0826" formatted="false">No hay ninguna app disponible para compartir</string>
+    <string name="wg_s_0827" formatted="false">No hay ningún instalador disponible</string>
+    <string name="wg_s_0828" formatted="false">No hay ninguna app disponible para abrir esto</string>
+    <string name="wg_s_0829" formatted="false">Sin permiso de almacenamiento no se puede guardar en la galería.</string>
+    <string name="wg_s_0830" formatted="false">No se encontraron publicaciones relacionadas</string>
+    <string name="wg_s_0831" formatted="false">No se encontraron apps relacionadas</string>
+    <string name="wg_s_0832" formatted="false">No se encontraron usuarios relacionados</string>
+    <string name="wg_s_0833" formatted="false">No se encontraron recursos relacionados</string>
+    <string name="wg_s_0834" formatted="false">Sin botones. Toca fuera o pulsa Atrás para cerrar.</string>
+    <string name="wg_s_0835" formatted="false">No hay más elementos</string>
+    <string name="wg_s_0836" formatted="false">Sin título, solo un texto y un botón Aceptar.</string>
+    <string name="wg_s_0837" formatted="false">"Error al registrar el callback de red: "</string>
+    <string name="wg_s_0838" formatted="false">Nota: Copia primero el paquete al almacenamiento del teléfono. Desempaquetar tarda unos minutos; asegúrate de tener suficiente espacio.</string>
+    <string name="wg_s_0839" formatted="false">"Activo "</string>
+    <string name="wg_s_0840" formatted="false">Última actividad desconocida</string>
+    <string name="wg_s_0841" formatted="false">Fin del flujo</string>
+    <string name="wg_s_0842" formatted="false">Historial</string>
+    <string name="wg_s_0843" formatted="false">Se han borrado la caché del navegador, la caché de API y los archivos temporales de la app.\n</string>
+    <string name="wg_s_0844" formatted="false">" del historial de navegación."</string>
+    <string name="wg_s_0845" formatted="false">El contenido que veas se guardará aquí.</string>
+    <string name="wg_s_0846" formatted="false">Mensaje</string>
+    <string name="wg_s_0847" formatted="false">"ID del mensaje: "</string>
+    <string name="wg_s_0848" formatted="false">Destinatario no válido. Vuelve atrás y abre el chat de nuevo.</string>
+    <string name="wg_s_0849" formatted="false">Mensaje retirado</string>
+    <string name="wg_s_0850" formatted="false">Acciones del mensaje</string>
+    <string name="wg_s_0851" formatted="false">Banners de mensajes desactivados</string>
+    <string name="wg_s_0852" formatted="false">"Tipo de mensaje: "</string>
+    <string name="wg_s_0853" formatted="false">Detalles del mensaje</string>
+    <string name="wg_s_0854" formatted="false">"Mensaje enviado: "</string>
+    <string name="wg_s_0855" formatted="false">Notificaciones</string>
+    <string name="wg_s_0856" formatted="false">Añadir</string>
+    <string name="wg_s_0857" formatted="false">Añadir al menú de inicio</string>
+    <string name="wg_s_0858" formatted="false">Borrando</string>
+    <string name="wg_s_0859" formatted="false">Limpieza incompleta</string>
+    <string name="wg_s_0860" formatted="false">Borrar</string>
+    <string name="wg_s_0861" formatted="false">Error al borrar</string>
+    <string name="wg_s_0862" formatted="false">Borrar todo el historial</string>
+    <string name="wg_s_0863" formatted="false">¿Borrar todo el historial?</string>
+    <string name="wg_s_0864" formatted="false">Vaciar lista de mensajes</string>
+    <string name="wg_s_0865" formatted="false">Borrar historial de mensajes del sistema</string>
+    <string name="wg_s_0866" formatted="false">Borrar historial del chat</string>
+    <string name="wg_s_0867" formatted="false">Borrar historial</string>
+    <string name="wg_s_0868" formatted="false">Borrar</string>
+    <string name="wg_s_0869" formatted="false">Demuestra las acciones neutral / negativa / positiva.</string>
+    <string name="wg_s_0870" formatted="false">Se pulsó Aceptar</string>
+    <string name="wg_s_0871" formatted="false">Los dispositivos virtuales creados al pulsar \"+\" se pueden gestionar aquí.</string>
+    <string name="wg_s_0872" formatted="false">" Pulsa \"Activar\" para establecer esta categoría de notificación en importancia alta."</string>
+    <string name="wg_s_0873" formatted="false">Tocar fuera o pulsar Atrás no cerrará este panel; solo puedes pulsar \"Cerrar\".</string>
+    <string name="wg_s_0874" formatted="false">Toca para ver detalles</string>
+    <string name="wg_s_0875" formatted="false">Toca \"Importar imagen local\" arriba a la derecha para comenzar.</string>
+    <string name="wg_s_0876" formatted="false">No se cierra al tocar fuera/Atrás</string>
+    <string name="wg_s_0877" formatted="false">Toca fuera para cerrar</string>
+    <string name="wg_s_0878" formatted="false">Versión</string>
+    <string name="wg_s_0879" formatted="false">"Versión "</string>
+    <string name="wg_s_0880" formatted="false">Código de versión</string>
+    <string name="wg_s_0881" formatted="false">"Código de versión "</string>
+    <string name="wg_s_0882" formatted="false">Código de versión: %d\n</string>
+    <string name="wg_s_0883" formatted="false">Nombre de versión: %s\n</string>
+    <string name="wg_s_0884" formatted="false">"Estado: "</string>
+    <string name="wg_s_0885" formatted="false">"Error al generar la solicitud: "</string>
+    <string name="wg_s_0886" formatted="false">U</string>
+    <string name="wg_s_0887" formatted="false">Abrir con otra app</string>
+    <string name="wg_s_0888" formatted="false">Usuario</string>
+    <string name="wg_s_0889" formatted="false">UID de usuario</string>
+    <string name="wg_s_0890" formatted="false">El usuario no existe o no hay datos disponibles</string>
+    <string name="wg_s_0891" formatted="false">Perfil del usuario</string>
+    <string name="wg_s_0892" formatted="false">Cuenta eliminada</string>
+    <string name="wg_s_0893" formatted="false">"Batería establecida en "</string>
+    <string name="wg_s_0894" formatted="false">"Batería: "</string>
+    <string name="wg_s_0895" formatted="false">Déjalo vacío para usar el nombre predeterminado del dispositivo</string>
+    <string name="wg_s_0896" formatted="false">Sesión de inicio incompleta, vuelve a iniciar sesión</string>
+    <string name="wg_s_0897" formatted="false">Sesión de inicio no válida</string>
+    <string name="wg_s_0898" formatted="false">Inicia sesión para ver este contenido</string>
+    <string name="wg_s_0899" formatted="false">Inicia sesión para usar el escáner QR.</string>
+    <string name="wg_s_0900" formatted="false">Inicia sesión para añadir a destacados</string>
+    <string name="wg_s_0901" formatted="false">Inicia sesión para obtener esta app.</string>
+    <string name="wg_s_0902" formatted="false">Inicia sesión para obtener este recurso.</string>
+    <string name="wg_s_0903" formatted="false">Error al iniciar sesión</string>
+    <string name="wg_s_0904" formatted="false">"Error al iniciar sesión: "</string>
+    <string name="wg_s_0905" formatted="false">Error al iniciar sesión, inténtalo de nuevo</string>
+    <string name="wg_s_0906" formatted="false">"Error al iniciar sesión: "</string>
+    <string name="wg_s_0907" formatted="false">Sesión caducada</string>
+    <string name="wg_s_0908" formatted="false">Sesión iniciada</string>
+    <string name="wg_s_0909" formatted="false">Método de inicio de sesión</string>
+    <string name="wg_s_0910" formatted="false">Método de inicio de sesión desconocido</string>
+    <string name="wg_s_0911" formatted="false">Hora de inicio de sesión</string>
+    <string name="wg_s_0912" formatted="false">" El estado de sesión, los dispositivos, los ajustes y las descargas no se verán afectados."</string>
+    <string name="wg_s_0913" formatted="false">Error en el estado de sesión</string>
+    <string name="wg_s_0914" formatted="false">Error en la solicitud de inicio de sesión</string>
+    <string name="wg_s_0915" formatted="false">La solicitud de inicio de sesión no es válida o ha caducado.</string>
+    <string name="wg_s_0916" formatted="false">A la solicitud de inicio de sesión le falta request_id</string>
+    <string name="wg_s_0917" formatted="false">Tiempo de espera agotado al iniciar sesión, inténtalo de nuevo</string>
+    <string name="wg_s_0918" formatted="false">" bytes, preparando para procesar"</string>
+    <string name="wg_s_0919" formatted="false">"Error al escuchar mensajes: "</string>
+    <string name="wg_s_0920" formatted="false">Permiso de cámara denegado</string>
+    <string name="wg_s_0921" formatted="false">Mira quién te ha seguido</string>
+    <string name="wg_s_0922" formatted="false">Simulación sin conexión desactivada</string>
+    <string name="wg_s_0923" formatted="false">Simulación sin conexión activada</string>
+    <string name="wg_s_0924" formatted="false">Entendido</string>
+    <string name="wg_s_0925" formatted="false">Aceptar</string>
+    <string name="wg_s_0926" formatted="false">Aceptar / Cancelar / Más tarde</string>
+    <string name="wg_s_0927" formatted="false">¿Seguro que quieres dejar de seguir a este usuario?</string>
+    <string name="wg_s_0928" formatted="false">¿Seguro que quieres cerrar sesión? Esto borrará los datos locales de la cuenta en este dispositivo.</string>
+    <string name="wg_s_0929" formatted="false">Confirmar eliminación</string>
+    <string name="wg_s_0930" formatted="false">¿Seguro que quieres eliminar este registro del historial?</string>
+    <string name="wg_s_0931" formatted="false">¿Confirmar eliminación?</string>
+    <string name="wg_s_0932" formatted="false">¿Confirmar cambio en los ajustes del historial de navegación?</string>
+    <string name="wg_s_0933" formatted="false">Confirmar inicio de sesión</string>
+    <string name="wg_s_0934" formatted="false">Confirmar eliminación</string>
+    <string name="wg_s_0935" formatted="false">Confirmar eliminación de esta publicación</string>
+    <string name="wg_s_0936" formatted="false">Confirmar obtención</string>
+    <string name="wg_s_0937" formatted="false">Confirmar cierre de sesión</string>
+    <string name="wg_s_0938" formatted="false">Campo magnético</string>
+    <string name="wg_s_0939" formatted="false">Interacciones comunitarias, mensajes del sistema y mensajes privados</string>
+    <string name="wg_s_0940" formatted="false">Identidad comunitaria</string>
+    <string name="wg_s_0941" formatted="false">Aún no hay publicaciones en la comunidad</string>
+    <string name="wg_s_0942" formatted="false">Beneficios y ofertas</string>
+    <string name="wg_s_0943" formatted="false">"Salió de primer plano "</string>
+    <string name="wg_s_0944" formatted="false">Se han borrado las conversaciones privadas y los mensajes del sistema.</string>
+    <string name="wg_s_0945" formatted="false">Puntos insuficientes</string>
+    <string name="wg_s_0946" formatted="false">Tienda de puntos</string>
+    <string name="wg_s_0947" formatted="false">Quitar</string>
+    <string name="wg_s_0948" formatted="false">Tras quitarlo, dejará de mostrarse en esta lista.</string>
+    <string name="wg_s_0949" formatted="false">Tras quitarlo, podrás volver a añadirlo cuando el dispositivo se reconecte.</string>
+    <string name="wg_s_0950" formatted="false">Al quitarlo se restaurará el avatar de texto con la inicial de tu apodo.</string>
+    <string name="wg_s_0951" formatted="false">Al quitarlo se restaurará el fondo predeterminado.</string>
+    <string name="wg_s_0952" formatted="false">Tras quitarla, esta conversación se eliminará de la lista de notificaciones de esta cuenta.</string>
+    <string name="wg_s_0953" formatted="false">Error al quitar</string>
+    <string name="wg_s_0954" formatted="false">Error al quitar, inténtalo más tarde</string>
+    <string name="wg_s_0955" formatted="false">Quitar avatar actual</string>
+    <string name="wg_s_0956" formatted="false">Quitar fondo actual</string>
+    <string name="wg_s_0957" formatted="false">Quitar de destacados</string>
+    <string name="wg_s_0958" formatted="false">Quitar mensaje</string>
+    <string name="wg_s_0959" formatted="false">Quitar imagen de fondo</string>
+    <string name="wg_s_0960" formatted="false">Quitar dispositivo</string>
+    <string name="wg_s_0961" formatted="false">Eliminar sesión</string>
+    <string name="wg_s_0962" formatted="false">Más tarde</string>
+    <string name="wg_s_0963" formatted="false">Recordar más tarde</string>
+    <string name="wg_s_0964" formatted="false">JSON vacío → estado vacío</string>
+    <string name="wg_s_0965" formatted="false">ID vacío → estado no válido</string>
+    <string name="wg_s_0966" formatted="false">Dispositivos wearables</string>
+    <string name="wg_s_0967" formatted="false">Actualizar ahora</string>
+    <string name="wg_s_0968" formatted="false">"Línea "</string>
+    <string name="wg_s_0969" formatted="false">Tiempo de espera agotado esperando OKAY del invitado</string>
+    <string name="wg_s_0970" formatted="false">En espera</string>
+    <string name="wg_s_0971" formatted="false">"Error al actualizar la biografía: "</string>
+    <string name="wg_s_0972" formatted="false">Biografía actualizada</string>
+    <string name="wg_s_0973" formatted="false">"Tipo: "</string>
+    <string name="wg_s_0974" formatted="false">Lista de seguidores</string>
+    <string name="wg_s_0975" formatted="false">Se perdió el permiso de acceso a este archivo en la carpeta de descargas del sistema. Descárgalo de nuevo para abrirlo.</string>
+    <string name="wg_s_0976" formatted="false">El sistema redujo la prioridad de las notificaciones de \"Nuevos mensajes\", por lo que los mensajes privados no mostrarán avisos flotantes.</string>
+    <string name="wg_s_0977" formatted="false">Mensajes del sistema</string>
+    <string name="wg_s_0978" formatted="false">Avisos de mensajes del sistema, mensajes privados y otros</string>
+    <string name="wg_s_0979" formatted="false">Los mensajes del sistema se usan para recibir resultados de denuncias y avisos oficiales de la plataforma.</string>
+    <string name="wg_s_0980" formatted="false">Versión del sistema desconocida</string>
+    <string name="wg_s_0981" formatted="false">Versión del sistema: Android %s (API %d)</string>
+    <string name="wg_s_0982" formatted="false">Los avisos del sistema y resultados de denuncias aparecerán aquí.</string>
+    <string name="wg_s_0983" formatted="false">"Descargas totales: "</string>
+    <string name="wg_s_0984" formatted="false">Latitud,Longitud</string>
+    <string name="wg_s_0985" formatted="false">Solo aviso</string>
+    <string name="wg_s_0986" formatted="false">Solo aviso (sin botones)</string>
+    <string name="wg_s_0987" formatted="false">La latitud y la longitud deben ser números.</string>
+    <string name="wg_s_0988" formatted="false">"Error al vincular el servicio: "</string>
+    <string name="wg_s_0989" formatted="false">Detener otro dispositivo</string>
+    <string name="wg_s_0990" formatted="false">Detener e instalar</string>
+    <string name="wg_s_0991" formatted="false">Detener emulador</string>
+    <string name="wg_s_0992" formatted="false">Detener</string>
+    <string name="wg_s_0993" formatted="false">Seguir descargando</string>
+    <string name="wg_s_0994" formatted="false">Iniciar este dispositivo virtual detendrá la instancia en ejecución. ¿Continuar?</string>
+    <string name="wg_s_0995" formatted="false">Caché borrada</string>
+    <string name="wg_s_0996" formatted="false">SDK de compilación: %d\n</string>
+    <string name="wg_s_0997" formatted="false">Editar perfil</string>
+    <string name="wg_s_0998" formatted="false">"Falta exec stub: "</string>
+    <string name="wg_s_0999" formatted="false">Falta el destinatario del chat</string>
+    <string name="wg_s_1000" formatted="false">Falta el archivo de imagen (</string>
+    <string name="wg_s_1001" formatted="false">Red no disponible</string>
+    <string name="wg_s_1002" formatted="false">Red no disponible, comprueba tu conexión</string>
+    <string name="wg_s_1003" formatted="false">Red no disponible, inténtalo más tarde</string>
+    <string name="wg_s_1004" formatted="false">Error de red o el servidor no recibió el informe, inténtalo más tarde</string>
+    <string name="wg_s_1005" formatted="false">La red o el servicio no están disponibles temporalmente, inténtalo más tarde.</string>
+    <string name="wg_s_1006" formatted="false">"Error en la solicitud de red: "</string>
+    <string name="wg_s_1007" formatted="false">Tiempo de espera de red agotado, comprueba tu conexión e inténtalo de nuevo</string>
+    <string name="wg_s_1008" formatted="false">Error de conexión de red, reintentando</string>
+    <string name="wg_s_1009" formatted="false">Sesión web</string>
+    <string name="wg_s_1010" formatted="false">La página no se puede cargar en este momento, comprueba tu conexión e inténtalo de nuevo.</string>
+    <string name="wg_s_1011" formatted="false">"Error al sincronizar el inicio de sesión web: "</string>
+    <string name="wg_s_1012" formatted="false">Error al sincronizar el estado de inicio de sesión web, inténtalo más tarde</string>
+    <string name="wg_s_1013" formatted="false">Respuesta incompleta del ticket de inicio de sesión web</string>
+    <string name="wg_s_1014" formatted="false">Error de conexión web</string>
+    <string name="wg_s_1015" formatted="false">Historial del chat borrado</string>
+    <string name="wg_s_1016" formatted="false">Imagen de fondo</string>
+    <string name="wg_s_1017" formatted="false">La imagen de fondo no puede superar los 10 MB</string>
+    <string name="wg_s_1018" formatted="false">Se ha quitado la imagen de fondo.</string>
+    <string name="wg_s_1019" formatted="false">Fondo actualizado</string>
+    <string name="wg_s_1020" formatted="false">Comentarios de WGPro</string>
+    <string name="wg_s_1021" formatted="false">Recomendación de app WGPro</string>
+    <string name="wg_s_1022" formatted="false">WGPro\nhttps://wgpro.typheye.cn</string>
+    <string name="wg_s_1023" formatted="false">WGPro es la segunda generación sucesora de Wrist Manager. Hereda la mayoría de sus funciones principales mientras continúa optimizándose, renovándose y eliminando funciones innecesarias, con actualizaciones constantes. Admite instalación de apps por ADB, visualización de texto e imágenes y reproducción de video.</string>
+    <string name="wg_s_1024" formatted="false">Verificación honorífica</string>
+    <string name="wg_s_1025" formatted="false">Error al obtener</string>
+    <string name="wg_s_1026" formatted="false">Obteniendo código de verificación</string>
+    <string name="wg_s_1027" formatted="false">"VM "</string>
+    <string name="wg_s_1028" formatted="false">La acción de la VM no surtió efecto</string>
+    <string name="wg_s_1029" formatted="false">"VM: "</string>
+    <string name="wg_s_1030" formatted="false">Las funciones quitadas aparecerán aquí. Actualmente no hay ninguna para restaurar.</string>
+    <string name="wg_s_1031" formatted="false">Video</string>
+    <string name="wg_s_1032" formatted="false">Rol</string>
+    <string name="wg_s_1033" formatted="false">"Error al desempaquetar payload.tar, código de salida "</string>
+    <string name="wg_s_1034" formatted="false">"Error al descomprimir: "</string>
+    <string name="wg_s_1035" formatted="false">"Error al analizar la respuesta: "</string>
+    <string name="wg_s_1036" formatted="false">Verificación</string>
+    <string name="wg_s_1037" formatted="false">" del historial"</string>
+    <string name="wg_s_1038" formatted="false">ID del registro</string>
+    <string name="wg_s_1039" formatted="false">" del historial?"</string>
+    <string name="wg_s_1040" formatted="false">Nombre del dispositivo</string>
+    <string name="wg_s_1041" formatted="false">"Dispositivo "</string>
+    <string name="wg_s_1042" formatted="false">Marca del dispositivo: %s\n</string>
+    <string name="wg_s_1043" formatted="false">Modelo del dispositivo: %s\n</string>
+    <string name="wg_s_1044" formatted="false">Dispositivo creado</string>
+    <string name="wg_s_1045" formatted="false">"Error al solicitar permiso del dispositivo: "</string>
+    <string name="wg_s_1046" formatted="false">Gestión de dispositivos</string>
+    <string name="wg_s_1047" formatted="false">Detalles del dispositivo</string>
+    <string name="wg_s_1048" formatted="false">Ajustes y subpáginas</string>
+    <string name="wg_s_1049" formatted="false">Ajustar brillo</string>
+    <string name="wg_s_1050" formatted="false">Error al ajustar el brillo</string>
+    <string name="wg_s_1051" formatted="false">Establecer ubicación</string>
+    <string name="wg_s_1052" formatted="false">Error al establecer la ubicación</string>
+    <string name="wg_s_1053" formatted="false">Establecer ubicación (GPS)</string>
+    <string name="wg_s_1054" formatted="false">Establecer portapapeles</string>
+    <string name="wg_s_1055" formatted="false">Ajustar brillo de pantalla</string>
+    <string name="wg_s_1056" formatted="false">Establecer batería</string>
+    <string name="wg_s_1057" formatted="false">Error al establecer la batería</string>
+    <string name="wg_s_1058" formatted="false">"Comentarios "</string>
+    <string name="wg_s_1059" formatted="false">Comentario #</string>
+    <string name="wg_s_1060" formatted="false">"ID del comentario: "</string>
+    <string name="wg_s_1061" formatted="false">Comentario</string>
+    <string name="wg_s_1062" formatted="false">Error al comentar</string>
+    <string name="wg_s_1063" formatted="false">Comentario retirado</string>
+    <string name="wg_s_1064" formatted="false">Acciones del comentario</string>
+    <string name="wg_s_1065" formatted="false">"Fecha del comentario: "</string>
+    <string name="wg_s_1066" formatted="false">"Autor: "</string>
+    <string name="wg_s_1067" formatted="false">Detalles del comentario</string>
+    <string name="wg_s_1068" formatted="false">Esta sesión ya está conectada en otro lugar; se reconectará más tarde</string>
+    <string name="wg_s_1069" formatted="false">El estado de inicio de sesión de esta sesión caducará de inmediato y será necesario volver a iniciar sesión.</string>
+    <string name="wg_s_1070" formatted="false">Este contenido ya no está disponible</string>
+    <string name="wg_s_1071" formatted="false">No hay más descripción disponible por ahora.</string>
+    <string name="wg_s_1072" formatted="false">Aún no se ha obtenido. Vuelve a la página de detalles para desbloquearlo con puntos antes de descargar.</string>
+    <string name="wg_s_1073" formatted="false">Aún no se ha obtenido. Desbloquéalo con puntos antes de descargar.</string>
+    <string name="wg_s_1074" formatted="false">Esta publicación ya no es visible</string>
+    <string name="wg_s_1075" formatted="false">Esta app</string>
+    <string name="wg_s_1076" formatted="false">Aún no hay apps instaladas en este dispositivo virtual</string>
+    <string name="wg_s_1077" formatted="false">Este mensaje se ha eliminado del historial de chat de esta cuenta.</string>
+    <string name="wg_s_1078" formatted="false">Este mensaje se ha eliminado del historial de notificaciones de esta cuenta.</string>
+    <string name="wg_s_1079" formatted="false">Este mensaje fue retirado</string>
+    <string name="wg_s_1080" formatted="false">Esta función no está disponible en el motor actual</string>
+    <string name="wg_s_1081" formatted="false">Este registro no tiene identificador y no se puede eliminar</string>
+    <string name="wg_s_1082" formatted="false">Este registro no tiene identificador y no se puede quitar</string>
+    <string name="wg_s_1083" formatted="false">Este recurso</string>
+    <string name="wg_s_1084" formatted="false">Este recurso no tiene imagen de portada</string>
+    <string name="wg_s_1085" formatted="false">Este recurso fue creado y publicado por su autor, quien es responsable de su contenido.</string>
+    <string name="wg_s_1086" formatted="false">Este recurso fue recopilado de internet por la plataforma; los derechos pertenecen al autor original. Contáctanos para retirarlo si infringe derechos.</string>
+    <string name="wg_s_1087" formatted="false">"Esta imagen se ha descargado "</string>
+    <string name="wg_s_1088" formatted="false">Detalles</string>
+    <string name="wg_s_1089" formatted="false">Idioma</string>
+    <string name="wg_s_1090" formatted="false">Di algo para iniciar la conversación.</string>
+    <string name="wg_s_1091" formatted="false">Activa primero el modo de desarrollador</string>
+    <string name="wg_s_1092" formatted="false">Inicia sesión primero</string>
+    <string name="wg_s_1093" formatted="false">Inicia sesión primero en tu cuenta de Typheye</string>
+    <string name="wg_s_1094" formatted="false">Inicia sesión primero para gestionar destacados</string>
+    <string name="wg_s_1095" formatted="false">Introduce \"latitud,longitud\", por ejemplo 39.9042,116.4074.</string>
+    <string name="wg_s_1096" formatted="false">Comprueba tu conexión y desliza hacia abajo para reintentar.</string>
+    <string name="wg_s_1097" formatted="false">Comprueba tu conexión e inténtalo de nuevo.</string>
+    <string name="wg_s_1098" formatted="false">URL de solicitud no válida</string>
+    <string name="wg_s_1099" formatted="false">Error en la solicitud</string>
+    <string name="wg_s_1100" formatted="false">"Error en la solicitud: "</string>
+    <string name="wg_s_1101" formatted="false">Solicitud no válida</string>
+    <string name="wg_s_1102" formatted="false">"Error al construir la solicitud: "</string>
+    <string name="wg_s_1103" formatted="false">Inténtalo más tarde.</string>
+    <string name="wg_s_1104" formatted="false">Inténtalo más tarde</string>
+    <string name="wg_s_1105" formatted="false">Introducir texto</string>
+    <string name="wg_s_1106" formatted="false">Introduce un número entero entre 0 y 100.</string>
+    <string name="wg_s_1107" formatted="false">Introduce un número entero entre 0 y 255.</string>
+    <string name="wg_s_1108" formatted="false">Introduce un código de canje</string>
+    <string name="wg_s_1109" formatted="false">Introduce el código de canje</string>
+    <string name="wg_s_1110" formatted="false">Introduce palabras clave</string>
+    <string name="wg_s_1111" formatted="false">Introduce el código de verificación</string>
+    <string name="wg_s_1112" formatted="false">Selecciona una opción</string>
+    <string name="wg_s_1113" formatted="false">Leer sensores</string>
+    <string name="wg_s_1114" formatted="false">Error al leer los sensores</string>
+    <string name="wg_s_1115" formatted="false">"Error al leer la respuesta: "</string>
+    <string name="wg_s_1116" formatted="false">"Error al leer la imagen: "</string>
+    <string name="wg_s_1117" formatted="false">"Error de lectura: "</string>
+    <string name="wg_s_1118" formatted="false">Error al leer la lista de apps</string>
+    <string name="wg_s_1119" formatted="false">Error al leer el archivo seleccionado</string>
+    <string name="wg_s_1120" formatted="false">"Error al leer el registro: "</string>
+    <string name="wg_s_1121" formatted="false">Error al leer el estado del dispositivo</string>
+    <string name="wg_s_1122" formatted="false">El modo de depuración bloqueó el acceso a la red</string>
+    <string name="wg_s_1123" formatted="false">Modo de depuración: red desconectada</string>
+    <string name="wg_s_1124" formatted="false">Notificaciones relacionadas con la cuenta, como anomalías o suspensiones</string>
+    <string name="wg_s_1125" formatted="false">El servicio de perfiles no puede verificar la sesión temporalmente</string>
+    <string name="wg_s_1126" formatted="false">El perfil aún se está cargando, inténtalo de nuevo en un momento.</string>
+    <string name="wg_s_1127" formatted="false">El recurso no existe o ha sido retirado</string>
+    <string name="wg_s_1128" formatted="false">Error al cargar los recursos</string>
+    <string name="wg_s_1129" formatted="false">Nombre del recurso</string>
+    <string name="wg_s_1130" formatted="false">El recurso ya no es visible</string>
+    <string name="wg_s_1131" formatted="false">Recurso no disponible</string>
+    <string name="wg_s_1132" formatted="false">Recursos recomendados</string>
+    <string name="wg_s_1133" formatted="false">Acciones del recurso</string>
+    <string name="wg_s_1134" formatted="false">Recurso de internet</string>
+    <string name="wg_s_1135" formatted="false">Creado por el autor</string>
+    <string name="wg_s_1136" formatted="false">Puntos de regalo</string>
+    <string name="wg_s_1137" formatted="false">" El excedente se añadirá a tus puntos disponibles; si no tienes suficientes puntos, no podrás usar este código."</string>
+    <string name="wg_s_1138" formatted="false">Entrada</string>
+    <string name="wg_s_1139" formatted="false">Introduce palabras clave para buscar</string>
+    <string name="wg_s_1140" formatted="false">Introducir comando</string>
+    <string name="wg_s_1141" formatted="false">Panel de entrada</string>
+    <string name="wg_s_1142" formatted="false">Introduce lo que quieres buscar antes de pulsar Buscar.</string>
+    <string name="wg_s_1143" formatted="false">Introducir código de verificación</string>
+    <string name="wg_s_1144" formatted="false">"Entrada: "</string>
+    <string name="wg_s_1145" formatted="false">En ejecución</string>
+    <string name="wg_s_1146" formatted="false">En ejecución · gRPC 127.0.0.1:</string>
+    <string name="wg_s_1147" formatted="false">Falta el directorio de ejecución. Vuelve a crear este dispositivo desde su página de detalles.</string>
+    <string name="wg_s_1148" formatted="false">Aún no hay historial de descargas</string>
+    <string name="wg_s_1149" formatted="false">Aún no sigues a nadie</string>
+    <string name="wg_s_1150" formatted="false">Aún no hay publicaciones</string>
+    <string name="wg_s_1151" formatted="false">Aún no hay apps publicadas</string>
+    <string name="wg_s_1152" formatted="false">Aún no hay recursos publicados</string>
+    <string name="wg_s_1153" formatted="false">Aún sin biografía</string>
+    <string name="wg_s_1154" formatted="false">Aún no has bloqueado a nadie</string>
+    <string name="wg_s_1155" formatted="false">Aún no hay dispositivos vinculados</string>
+    <string name="wg_s_1156" formatted="false">Aún no hay historial de búsqueda</string>
+    <string name="wg_s_1157" formatted="false">Aún no hay registros para exportar</string>
+    <string name="wg_s_1158" formatted="false">Aún no hay apps destacadas</string>
+    <string name="wg_s_1159" formatted="false">Aún no hay recursos destacados</string>
+    <string name="wg_s_1160" formatted="false">Aún no hay accesos rápidos de inicio</string>
+    <string name="wg_s_1161" formatted="false">Aún no hay historial de navegación</string>
+    <string name="wg_s_1162" formatted="false">Aún no hay mensajes</string>
+    <string name="wg_s_1163" formatted="false">Ningún usuario ha compartido recursos aún</string>
+    <string name="wg_s_1164" formatted="false">Aún no hay mensajes directos</string>
+    <string name="wg_s_1165" formatted="false">Aún no hay dispositivos wearables</string>
+    <string name="wg_s_1166" formatted="false">Aún no tienes seguidores</string>
+    <string name="wg_s_1167" formatted="false">Aún no hay comentarios</string>
+    <string name="wg_s_1168" formatted="false">Este usuario aún no tiene biografía~</string>
+    <string name="wg_s_1169" formatted="false">Esto eliminará todo el historial de navegación de publicaciones, apps y recursos.</string>
+    <string name="wg_s_1170" formatted="false">Esta es una hoja inferior estándar de \"Título + Mensaje + Aceptar/Cancelar\".</string>
+    <string name="wg_s_1171" formatted="false">Todavía no hay contenido aquí.</string>
+    <string name="wg_s_1172" formatted="false">Aún no hay elementos guardados aquí</string>
+    <string name="wg_s_1173" formatted="false">"En primer plano "</string>
+    <string name="wg_s_1174" formatted="false">Abrir dispositivo virtual</string>
+    <string name="wg_s_1175" formatted="false">Progreso (no cancelable)</string>
+    <string name="wg_s_1176" formatted="false">"Conectado "</string>
+    <string name="wg_s_1177" formatted="false">Error de conexión</string>
+    <string name="wg_s_1178" formatted="false">Conecta tu reloj o pulsera Xiaomi para añadirlo y gestionarlo aquí.</string>
+    <string name="wg_s_1179" formatted="false">Tiempo de conexión agotado. Comprueba tu red e inténtalo de nuevo.</string>
+    <string name="wg_s_1180" formatted="false">Conexión interrumpida. Reintenta para reanudar.</string>
+    <string name="wg_s_1181" formatted="false">Conexión rechazada o red inaccesible. Inténtalo más tarde.</string>
+    <string name="wg_s_1182" formatted="false">Salir</string>
+    <string name="wg_s_1183" formatted="false">Elige un paquete de imagen Vela local (.zip) para importarlo y crear un dispositivo virtual.\n\n</string>
+    <string name="wg_s_1184" formatted="false">"Elemento seleccionado: "</string>
+    <string name="wg_s_1185" formatted="false">Seleccionar archivo</string>
+    <string name="wg_s_1186" formatted="false">Selecciona un .rpk local para instalar en \"</string>
+    <string name="wg_s_1187" formatted="false">Elige un navegador para descargar</string>
+    <string name="wg_s_1188" formatted="false">Elige una acción para esta app.</string>
+    <string name="wg_s_1189" formatted="false">Seleccionar dispositivo</string>
+    <string name="wg_s_1190" formatted="false">Opción 1</string>
+    <string name="wg_s_1191" formatted="false">Opción 3</string>
+    <string name="wg_s_1192" formatted="false">Opción 2</string>
+    <string name="wg_s_1193" formatted="false">Centro de notificaciones</string>
+    <string name="wg_s_1194" formatted="false">Los avisos los gestiona el sistema. Toca una opción para abrir los ajustes del sistema.</string>
+    <string name="wg_s_1195" formatted="false">Contáctanos por correo</string>
+    <string name="wg_s_1196" formatted="false">Contáctanos por QQ</string>
+    <string name="wg_s_1197" formatted="false">Correo</string>
+    <string name="wg_s_1198" formatted="false">Correo typheye@typheye.com copiado</string>
+    <string name="wg_s_1199" formatted="false">Código de verificación por correo</string>
+    <string name="wg_s_1200" formatted="false">Algunos archivos temporales en uso no se pudieron eliminar. Inténtalo más tarde.</string>
+    <string name="wg_s_1201" formatted="false">Vincula un dispositivo para instalar en tu reloj.</string>
+    <string name="wg_s_1202" formatted="false">Reiniciar</string>
+    <string name="wg_s_1203" formatted="false">Reiniciando</string>
+    <string name="wg_s_1204" formatted="false">Error al reiniciar</string>
+    <string name="wg_s_1205" formatted="false">Reiniciar invitado</string>
+    <string name="wg_s_1206" formatted="false">Reintentar</string>
+    <string name="wg_s_1207" formatted="false">Recargar</string>
+    <string name="wg_s_1208" formatted="false">Enlace</string>
+    <string name="wg_s_1209" formatted="false">Enlace copiado al portapapeles</string>
+    <string name="wg_s_1210" formatted="false">La tarea de descarga de la imagen no existe o falta el archivo</string>
+    <string name="wg_s_1211" formatted="false">Imagen no disponible</string>
+    <string name="wg_s_1212" formatted="false">Paquete de imagen no válido: falta la declaración devices en config.json</string>
+    <string name="wg_s_1213" formatted="false">No se encontró el paquete de imagen. Descárgalo o impórtalo localmente primero.</string>
+    <string name="wg_s_1214" formatted="false">Tamaño de imagen</string>
+    <string name="wg_s_1215" formatted="false">Versión de imagen</string>
+    <string name="wg_s_1216" formatted="false">Contenido extenso</string>
+    <string name="wg_s_1217" formatted="false">Contenido extenso (desplazable)</string>
+    <string name="wg_s_1218" formatted="false">Mantén pulsada una tarjeta abajo para añadirla al menú de accesos rápidos.</string>
+    <string name="wg_s_1219" formatted="false">Giroscopio</string>
+    <string name="wg_s_1220" formatted="false">Escribe algo aquí</string>
+    <string name="wg_s_1221" formatted="false">"Requiere "</string>
+    <string name="wg_s_1222" formatted="false">Requiere Android 12 o superior</string>
+    <string name="wg_s_1223" formatted="false">" requiere iniciar sesión primero en tu cuenta de Typheye."</string>
+    <string name="wg_s_1224" formatted="false">Requiere obtención previa</string>
+    <string name="wg_s_1225" formatted="false">Actualización necesaria</string>
+    <string name="wg_s_1226" formatted="false">Inicio de sesión requerido</string>
+    <string name="wg_s_1227" formatted="false">Inicia sesión para usar esta función</string>
+    <string name="wg_s_1228" formatted="false">Se requiere permiso de cámara</string>
+    <string name="wg_s_1229" formatted="false">Se necesita permiso de cámara para escanear códigos QR. Actívalo en ajustes del sistema e inténtalo de nuevo.</string>
+    <string name="wg_s_1230" formatted="false">"Longitud de paquete no válida "</string>
+    <string name="wg_s_1231" formatted="false">Previsualizar una imagen</string>
+    <string name="wg_s_1232" formatted="false">"Se envió un código de verificación a tu correo. Completa la verificación en "</string>
+    <string name="wg_s_1233" formatted="false">" (puerto reenviado del host para el depurador invitado 10.0.2.15:101)"</string>
+    <string name="wg_s_1234" formatted="false">" (el catálogo/detalles de apps, inicio y recursos se recargarán desde el servidor); los recursos, apps e imágenes descargados no se eliminarán. "</string>
+    <string name="wg_s_1235" formatted="false">" (código de versión "</string>
+    <string name="wg_s_1236" formatted="false">" (total en directorio: "</string>
+    <string name="wg_s_1237" formatted="false">(vacío)</string>
+    <string name="wg_s_1238" formatted="false">). Elimina y vuelve a crear este dispositivo desde su página de detalles.</string>
+    <string name="wg_s_1239" formatted="false">. Canjea puntos primero e inténtalo de nuevo.</string>
+    <string name="wg_s_1240" formatted="false">. El espacio real ocupado puede variar ligeramente según el dispositivo y el método de extracción.</string>
+    <string name="wg_s_1241" formatted="false">. El espacio real ocupado puede variar ligeramente según el sistema y los datos de ejecución.</string>
+    <string name="wg_s_1242" formatted="false">. Los datos de la app en el dispositivo virtual también se eliminarán.</string>
+    <string name="wg_s_1243" formatted="false">. ¿Quieres actualizar ahora?</string>
+    <string name="wg_s_1244" formatted="false">. Las funciones relacionadas las proporciona la propia app; consulta los detalles dentro de la app.</string>
+    <string name="wg_s_1245" formatted="false">. Inténtalo de nuevo más tarde.</string>
+    <string name="wg_s_1246" formatted="false">Cuenta de Typheye</string>
+    <string name="wg_s_1247" formatted="false">Crea dispositivos virtuales Vela en un toque con vista previa en vivo, inyección táctil y depuración</string>
+    <string name="wg_s_1248" formatted="false">Atrás</string>
+    <string name="wg_s_1249" formatted="false">Reportar error</string>
+    <string name="wg_s_1250" formatted="false">Descargar</string>
+    <string name="wg_s_1251" formatted="false">No autorices dispositivos desconocidos</string>
+    <string name="wg_s_1252" formatted="false">Perfil</string>
+    <string name="wg_s_1253" formatted="false">Inicio</string>
+    <string name="wg_s_1254" formatted="false">Conoce cómo gestionamos tus datos y privacidad</string>
+    <string name="wg_s_1255" formatted="false">Eliminar la cuenta de Typheye de este dispositivo</string>
+    <string name="wg_s_1256" formatted="false">Importar localmente</string>
+    <string name="wg_s_1257" formatted="false">Desde la conexión de dispositivos hasta la comunidad, esta versión trae muchas novedades por descubrir.</string>
+    <string name="wg_s_1258" formatted="false">Siempre tienes el control</string>
+    <string name="wg_s_1259" formatted="false">Mantener la sincronización y descargas en segundo plano (opcional)</string>
+    <string name="wg_s_1260" formatted="false">Experiencia visual renovada</string>
+    <string name="wg_s_1261" formatted="false">Acerca de</string>
+    <string name="wg_s_1262" formatted="false">Acerca de esta app</string>
+    <string name="wg_s_1263" formatted="false">Acerca de este dispositivo</string>
+    <string name="wg_s_1264" formatted="false">Acerca de este recurso</string>
+    <string name="wg_s_1265" formatted="false">Seguir</string>
+    <string name="wg_s_1266" formatted="false">Cerrar</string>
+    <string name="wg_s_1267" formatted="false">Publicar</string>
+    <string name="wg_s_1268" formatted="false">Escribir un comentario</string>
+    <string name="wg_s_1269" formatted="false">Todo listo</string>
+    <string name="wg_s_1270" formatted="false">Compartir app</string>
+    <string name="wg_s_1271" formatted="false">Crear cuenta</string>
+    <string name="wg_s_1272" formatted="false">Eliminar</string>
+    <string name="wg_s_1273" formatted="false">Publicaciones</string>
+    <string name="wg_s_1274" formatted="false">Explora publicaciones, apps y recursos en un solo lugar: publica, guarda, comenta y sigue</string>
+    <string name="wg_s_1275" formatted="false">Color dinámico</string>
+    <string name="wg_s_1276" formatted="false">Incluye servicios dentro de la app</string>
+    <string name="wg_s_1277" formatted="false">Chat instantáneo, avisos del sistema y centro de notificaciones con conteo claro de no leídos</string>
+    <string name="wg_s_1278" formatted="false">Conecta tus dispositivos y explora más en tu muñeca</string>
+    <string name="wg_s_1279" formatted="false">E</string>
+    <string name="wg_s_1280" formatted="false">Enviar mensaje</string>
+    <string name="wg_s_1281" formatted="false">Explora más posibilidades</string>
+    <string name="wg_s_1282" formatted="false">Enviar</string>
+    <string name="wg_s_1283" formatted="false">Otro dispositivo solicita iniciar sesión en tu cuenta de Typheye. Confirma que fuiste tú.</string>
+    <string name="wg_s_1284" formatted="false">Puedes gestionar los permisos en cualquier momento en ajustes del sistema, o cerrar sesión y borrar los datos de conexión en la app.</string>
+    <string name="wg_s_1285" formatted="false">Typheye</string>
+    <string name="wg_s_1286" formatted="false">Aceptar y continuar</string>
+    <string name="wg_s_1287" formatted="false">Sincroniza favoritos, historial, recursos y dispositivos vinculados</string>
+    <string name="wg_s_1288" formatted="false">Notificación persistente en segundo plano</string>
+    <string name="wg_s_1289" formatted="false">Envíanos tus comentarios o sugerencias</string>
+    <string name="wg_s_1290" formatted="false">Buscar nuevas versiones al iniciar</string>
+    <string name="wg_s_1291" formatted="false">Activar modo oscuro</string>
+    <string name="wg_s_1292" formatted="false">Activar desenfoque gaussiano</string>
+    <string name="wg_s_1293" formatted="false">Tamaño</string>
+    <string name="wg_s_1294" formatted="false">Avatar</string>
+    <string name="wg_s_1295" formatted="false">Notificaciones en tiempo real con respaldo automático por sondeo en redes débiles, incluso en segundo plano</string>
+    <string name="wg_s_1296" formatted="false">Contraseña, protección y métodos de inicio de sesión</string>
+    <string name="wg_s_1297" formatted="false">Importar app</string>
+    <string name="wg_s_1298" formatted="false">Herramientas, apps y recursos en un solo lugar</string>
+    <string name="wg_s_1299" formatted="false">Usuarios bloqueados</string>
+    <string name="wg_s_1300" formatted="false">Actualizado</string>
+    <string name="wg_s_1301" formatted="false">Sesiones activas</string>
+    <string name="wg_s_1302" formatted="false">Apps</string>
+    <string name="wg_s_1303" formatted="false">Se produjo una excepción no controlada. Los detalles del error se han registrado.</string>
+    <string name="wg_s_1304" formatted="false">Fondo de vidrio esmerilado para las barras superior y de navegación</string>
+    <string name="wg_s_1305" formatted="false">Gestor de apps</string>
+    <string name="wg_s_1306" formatted="false">Canal</string>
+    <string name="wg_s_1307" formatted="false">Desarrollo y mantenimiento</string>
+    <string name="wg_s_1308" formatted="false">Modo desarrollador</string>
+    <string name="wg_s_1309" formatted="false">Desarrollador</string>
+    <string name="wg_s_1310" formatted="false">Registra llamadas a la API y diagnósticos al activarlo</string>
+    <string name="wg_s_1311" formatted="false">Comenzar</string>
+    <string name="wg_s_1312" formatted="false">Licencias de código abierto</string>
+    <string name="wg_s_1313" formatted="false">Proyecto de código abierto</string>
+    <string name="wg_s_1314" formatted="false">Error</string>
+    <string name="wg_s_1315" formatted="false">Avatar actual</string>
+    <string name="wg_s_1316" formatted="false">Accesos rápidos</string>
+    <string name="wg_s_1317" formatted="false">Linterna</string>
+    <string name="wg_s_1318" formatted="false">Abrir perfil de usuario</string>
+    <string name="wg_s_1319" formatted="false">Probar API en la nube</string>
+    <string name="wg_s_1320" formatted="false">Empieza a buscar aquí</string>
+    <string name="wg_s_1321" formatted="false">Guardar</string>
+    <string name="wg_s_1322" formatted="false">C</string>
+    <string name="wg_s_1323" formatted="false">Controla tus datos</string>
+    <string name="wg_s_1324" formatted="false">Asistente de transferencia de archivos</string>
+    <string name="wg_s_1325" formatted="false">Novedades</string>
+    <string name="wg_s_1326" formatted="false">Novedades</string>
+    <string name="wg_s_1327" formatted="false">Registros</string>
+    <string name="wg_s_1328" formatted="false">Destacado</string>
+    <string name="wg_s_1329" formatted="false">Apodo</string>
+    <string name="wg_s_1330" formatted="false">Mostrar más acciones</string>
+    <string name="wg_s_1331" formatted="false">Más</string>
+    <string name="wg_s_1332" formatted="false">Términos de servicio y Política de privacidad</string>
+    <string name="wg_s_1333" formatted="false">Permisos transparentes y sincronización segura de cuenta y dispositivos</string>
+    <string name="wg_s_1334" formatted="false">Compilación</string>
+    <string name="wg_s_1335" formatted="false">Ver info de memoria</string>
+    <string name="wg_s_1336" formatted="false">Ver y gestionar las sesiones iniciadas</string>
+    <string name="wg_s_1337" formatted="false">Ver y gestionar usuarios bloqueados</string>
+    <string name="wg_s_1338" formatted="false">Ver la asignación y uso actual del heap de Java</string>
+    <string name="wg_s_1339" formatted="false">Ver registros</string>
+    <string name="wg_s_1340" formatted="false">Ver solicitudes de red y acciones registradas en esta sesión</string>
+    <string name="wg_s_1341" formatted="false">Consulta el estado de conexión y realiza acciones rápidas</string>
+    <string name="wg_s_1342" formatted="false">Cambiar tema claro y oscuro automáticamente según el sistema</string>
+    <string name="wg_s_1343" formatted="false">Comprobar el estado de la API de comunidad, recursos y tienda de apps</string>
+    <string name="wg_s_1344" formatted="false">Nuevo dispositivo Xiaomi detectado</string>
+    <string name="wg_s_1345" formatted="false">Simulaciones</string>
+    <string name="wg_s_1346" formatted="false">Simular sin conexión</string>
+    <string name="wg_s_1347" formatted="false">Simula estados sin conexión, sesión cerrada y actualización disponible</string>
+    <string name="wg_s_1348" formatted="false">Simular actualización disponible</string>
+    <string name="wg_s_1349" formatted="false">Simular sesión cerrada</string>
+    <string name="wg_s_1350" formatted="false">Pantalla del dispositivo virtual</string>
+    <string name="wg_s_1351" formatted="false">Cargando...</string>
+    <string name="wg_s_1352" formatted="false">Información legal</string>
+    <string name="wg_s_1353" formatted="false">Banners de mensajes, avisos en segundo plano y No molestar</string>
+    <string name="wg_s_1354" formatted="false">Banners y alertas de mensajes</string>
+    <string name="wg_s_1355" formatted="false">Mensajes al instante</string>
+    <string name="wg_s_1356" formatted="false">Modo oscuro</string>
+    <string name="wg_s_1357" formatted="false">Añadir función</string>
+    <string name="wg_s_1358" formatted="false">Añadir dispositivo</string>
+    <string name="wg_s_1359" formatted="false">Borrar caché del navegador y archivos temporales de la app</string>
+    <string name="wg_s_1360" formatted="false">Borrar caché</string>
+    <string name="wg_s_1361" formatted="false">Toca para ver y añadir</string>
+    <string name="wg_s_1362" formatted="false">Un WGPro totalmente renovado</string>
+    <string name="wg_s_1363" formatted="false">Información de versión, dispositivo e instalación</string>
+    <string name="wg_s_1364" formatted="false">Encendido</string>
+    <string name="wg_s_1365" formatted="false">Iniciar sesión</string>
+    <string name="wg_s_1366" formatted="false">Inicia sesión en Typheye</string>
+    <string name="wg_s_1367" formatted="false">API objetivo</string>
+    <string name="wg_s_1368" formatted="false">Confirmar</string>
+    <string name="wg_s_1369" formatted="false">Nueva comunidad</string>
+    <string name="wg_s_1370" formatted="false">Mensaje directo</string>
+    <string name="wg_s_1371" formatted="false">Banners, sonido y vibración para mensajes directos y del sistema</string>
+    <string name="wg_s_1372" formatted="false">Mensajes y notificaciones</string>
+    <string name="wg_s_1373" formatted="false">Puntos</string>
+    <string name="wg_s_1374" formatted="false">Avisos sobre puntos, adquisiciones y seguridad de la cuenta</string>
+    <string name="wg_s_1375" formatted="false">Más tarde</string>
+    <string name="wg_s_1376" formatted="false">Biografía</string>
+    <string name="wg_s_1377" formatted="false">Seguidores</string>
+    <string name="wg_s_1378" formatted="false">Dispositivos en un solo lugar</string>
+    <string name="wg_s_1379" formatted="false">Continuar</string>
+    <string name="wg_s_1380" formatted="false">Editar</string>
+    <string name="wg_s_1381" formatted="false">Contacto y comentarios</string>
+    <string name="wg_s_1382" formatted="false">Simulación de reloj</string>
+    <string name="wg_s_1383" formatted="false">WGPro</string>
+    <string name="wg_s_1384" formatted="false">Icono de la app WGPro</string>
+    <string name="wg_s_1385" formatted="false">WGPro solo solicita permisos cuando son necesarios. Los datos de tu cuenta, dispositivos y archivos nunca se usan para otros fines.</string>
+    <string name="wg_s_1386" formatted="false">Tema automático</string>
+    <string name="wg_s_1387" formatted="false">Buscar actualizaciones automáticamente</string>
+    <string name="wg_s_1388" formatted="false">Obtener</string>
+    <string name="wg_s_1389" formatted="false">Me gusta</string>
+    <string name="wg_s_1390" formatted="false">Superposición de bisel</string>
+    <string name="wg_s_1391" formatted="false">Hace que la próxima solicitud de red devuelva un error de conexión</string>
+    <string name="wg_s_1392" formatted="false">Hace que la próxima solicitud de autenticación devuelva sesión cerrada</string>
+    <string name="wg_s_1393" formatted="false">Muestra \"Actualización disponible\" en la página Acerca de</string>
+    <string name="wg_s_1394" formatted="false">D</string>
+    <string name="wg_s_1395" formatted="false">Dispositivos</string>
+    <string name="wg_s_1396" formatted="false">Apariencia del dispositivo</string>
+    <string name="wg_s_1397" formatted="false">Estado del dispositivo</string>
+    <string name="wg_s_1398" formatted="false">Registros de comunicación del dispositivo</string>
+    <string name="wg_s_1399" formatted="false">Ajustes</string>
+    <string name="wg_s_1400" formatted="false">Configura los accesos rápidos al mantener pulsado el icono de la app</string>
+    <string name="wg_s_1401" formatted="false">Comentarios</string>
+    <string name="wg_s_1402" formatted="false">Diagnóstico</string>
+    <string name="wg_s_1403" formatted="false">Depuración</string>
+    <string name="wg_s_1404" formatted="false">Cuenta</string>
+    <string name="wg_s_1405" formatted="false">Avatar de cuenta</string>
+    <string name="wg_s_1406" formatted="false">Seguridad de la cuenta</string>
+    <string name="wg_s_1407" formatted="false">Notificaciones de la cuenta</string>
+    <string name="wg_s_1408" formatted="false">Recursos</string>
+    <string name="wg_s_1409" formatted="false">Me gusta</string>
+    <string name="wg_s_1410" formatted="false">Generar colores a partir del fondo de pantalla (Android 12+)</string>
+    <string name="wg_s_1411" formatted="false">Introduce un UID para ver el perfil y contenido público del usuario</string>
+    <string name="wg_s_1412" formatted="false">Ejecutar dispositivos virtuales locales (emulador Vela), requiere proceso persistente y activación continua</string>
+    <string name="wg_s_1413" formatted="false">Atrás</string>
+    <string name="wg_s_1414" formatted="false">Entrar a WGPro</string>
+    <string name="wg_s_1415" formatted="false">Conecta tus wearables y tu vida digital</string>
+    <string name="wg_s_1416" formatted="false">Salir de esta página y volver a mostrar la guía inicial</string>
+    <string name="wg_s_1417" formatted="false">Cerrar sesión</string>
+    <string name="wg_s_1418" formatted="false">Elige un nuevo avatar de perfil</string>
+    <string name="wg_s_1419" formatted="false">General</string>
+    <string name="wg_s_1420" formatted="false">Notificaciones</string>
+    <string name="wg_s_1421" formatted="false">Ajustes de notificaciones</string>
+    <string name="wg_s_1422" formatted="false">Reiniciar app</string>
+    <string name="wg_s_1423" formatted="false">Repetir guía inicial</string>
+    <string name="wg_s_1424" formatted="false">Leer Términos de servicio y Política de privacidad</string>
+    <string name="wg_s_1425" formatted="false">Información adicional</string>
+    <string name="wg_s_1426" formatted="false">La privacidad debe ser clara y sencilla</string>
+    <string name="wg_s_1427" formatted="false">Bajar volumen</string>
+    <string name="wg_s_1428" formatted="false">Subir volumen</string>
+    <string name="wg_s_1429" formatted="false">Página del proyecto</string>
+    <string name="wg_s_1430" formatted="false">Inicio</string>
+    <string name="wg_s_1431" formatted="false">Barras con desenfoque gaussiano, tema claro/oscuro y hojas inferiores unificadas</string>
+    <string name="wg_s_1432" formatted="false">Avanzado</string>
+</resources>

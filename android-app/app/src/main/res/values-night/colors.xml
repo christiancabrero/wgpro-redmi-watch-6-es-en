@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand_primary">@color/monet_primary</color>
+    <color name="brand_soft">@color/monet_primary_container</color>
+    <color name="brand_on_soft">@color/monet_on_primary_container</color>
+    <!-- 一段式配色：页面背景与应用栏/导航栏一致（OLED 纯黑） -->
+    <color name="surface_page">@color/surface_primary</color>
+    <color name="surface_primary">#FF000000</color>
+    <!-- 应用栏/导航栏毛玻璃底色（内容从下方透出） -->
+    <color name="surface_bar">#B3000000</color>
+    <color name="surface_secondary">#FF1C1C1C</color>
+    <!-- 搜索框描边（深色模式下提亮一点，否则看不出轮廓） -->
+    <color name="search_box_stroke">@color/monet_outline_variant</color>
+    <color name="web_progress_track">@color/monet_surface_variant</color>
+    <color name="surface_elevated">#FF1C1C1C</color>
+    <color name="profile_detail_sheet">@color/surface_page</color>
+    <color name="profile_card_pressed">@color/monet_surface_container_high</color>
+    <color name="profile_button_transparent">#66FFFFFF</color>
+    <color name="profile_loading_overlay">#E6101417</color>
+    <color name="outline_soft">@color/monet_outline_variant</color>
+    <color name="text_primary">@color/monet_on_surface</color>
+    <color name="text_secondary">@color/monet_on_surface_variant</color>
+    <color name="text_tertiary">@color/monet_outline</color>
+    <!-- 抽屉拖拽小横条：半透明，避免看起来像一块不透明的亮色块 -->
+    <color name="sheet_handle">#59FFFFFF</color>
+    <color name="status_success">#FF54D2B0</color>
+    <color name="status_success_soft">#FF173B34</color>
+    <color name="status_warning">#FFF0AE5D</color>
+    <color name="status_warning_soft">#FF49331C</color>
+    <color name="status_danger">#FFFF8585</color>
+    <!-- 编辑常用功能：删除区（淡红底 + 红虚线轮廓） -->
+    <color name="status_danger_soft">#17D84A4A</color>
+    <color name="status_danger_soft_active">#38D84A4A</color>
+    <color name="status_danger_muted">#FFBE7373</color>
+    <color name="banner_blue">#FF3048A6</color>
+    <color name="banner_green">#FF076858</color>
+    <color name="banner_coral">#FF963D4D</color>
+    <color name="banner_amber">#FF805318</color>
+    <color name="media_blue">#FF263153</color>
+    <color name="media_green">#FF173A33</color>
+    <color name="media_coral">#FF48262D</color>
+    <color name="media_amber">#FF44341E</color>
+    <color name="tab_accent">@color/brand_primary</color>
+    <color name="tab_accent_th">@color/brand_soft</color>
+    <color name="tab">@color/surface_primary</color>
+    <color name="text_u1">@color/text_primary</color>
+    <color name="text_u2">@color/text_secondary</color>
+    <!-- 积分卡：与浅色模式同一个绿（#FF3FA878），这里显式写一份，
+         以后要单独调深色只改这一行即可。 -->
+    <!-- 进度填充区域内的反色文字：填充是亮色时用它（深色模式下 colorPrimary 是亮蓝，白字看不清） -->
+    <color name="text_on_fill">#FF17191E</color>
+    <color name="points_card_bg">#FF3FA878</color>
+    <color name="surface_container_lowest">#FF000000</color>
+    <color name="surface_container_low">#FF141414</color>
+    <color name="surface_container">#FF1A1A1A</color>
+    <color name="surface_container_high">#FF202020</color>
+    <color name="surface_container_highest">#FF262628</color>
+</resources>

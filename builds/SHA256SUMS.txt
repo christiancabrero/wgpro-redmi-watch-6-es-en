@@ -1,0 +1,4 @@
+e8e8d358297f08fc97ba1e89ebe1b22d4cc3f670cec3b1899e74af5eaf97ff90  wgpro_p65_redmi-watch-6_3.26.11_es-en.rpk
+797b872c9cabb4025a651480aa2fc94c9e4c2f722c815a435b85fdc8177c26a6  wgpro_p65_redmi-watch-6_3.26.11_es.rpk
+45fc3ee0f27fae72d3981ae5da1e5cbbd9c57cfa4d19c856fe62251491d94433  wgpro_p65_redmi-watch-6_3.26.11_en.rpk
+f9c90b0df6a2ad6d6e9ca2563d28a1a17b881dc80fd673db176c57f07b9dcae2  wgpro-android-3.26.11-es-en.apk
